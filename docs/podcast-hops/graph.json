@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T14:06:43Z",
+  "generatedAt": "2026-11-23T16:39:03Z",
   "defaultFrom": "Eric Smith",
   "defaultTo": "Chiara Marletto",
   "podcasts": [
@@ -9,11 +9,11 @@
       "hosts": [
         "Dwarkesh Patel"
       ],
-      "episodeCount": 126,
-      "rssItems": 146,
+      "episodeCount": 127,
+      "rssItems": 147,
       "guestCount": 106,
       "newItems": 1,
-      "reusedItems": 145
+      "reusedItems": 146
     },
     {
       "id": "toe",
@@ -21,11 +21,11 @@
       "hosts": [
         "Curt Jaimungal"
       ],
-      "episodeCount": 327,
-      "rssItems": 373,
-      "guestCount": 229,
-      "newItems": 2,
-      "reusedItems": 371
+      "episodeCount": 328,
+      "rssItems": 374,
+      "guestCount": 230,
+      "newItems": 1,
+      "reusedItems": 373
     },
     {
       "id": "dissenter",
@@ -33,11 +33,11 @@
       "hosts": [
         "Ricardo Lopes"
       ],
-      "episodeCount": 1294,
-      "rssItems": 1326,
-      "guestCount": 1091,
+      "episodeCount": 1297,
+      "rssItems": 1329,
+      "guestCount": 1094,
       "newItems": 3,
-      "reusedItems": 1323
+      "reusedItems": 1326
     },
     {
       "id": "jim-rutt",
@@ -67,11 +67,11 @@
       "hosts": [
         "Lex Fridman"
       ],
-      "episodeCount": 474,
-      "rssItems": 504,
-      "guestCount": 411,
+      "episodeCount": 475,
+      "rssItems": 505,
+      "guestCount": 412,
       "newItems": 1,
-      "reusedItems": 503
+      "reusedItems": 504
     },
     {
       "id": "mindscape",
@@ -79,11 +79,11 @@
       "hosts": [
         "Sean Carroll"
       ],
-      "episodeCount": 349,
-      "rssItems": 453,
-      "guestCount": 352,
+      "episodeCount": 350,
+      "rssItems": 454,
+      "guestCount": 353,
       "newItems": 1,
-      "reusedItems": 452
+      "reusedItems": 453
     },
     {
       "id": "cwt",
@@ -94,8 +94,8 @@
       "episodeCount": 296,
       "rssItems": 307,
       "guestCount": 276,
-      "newItems": 1,
-      "reusedItems": 306
+      "newItems": 0,
+      "reusedItems": 307
     },
     {
       "id": "foresight",
@@ -103,10 +103,10 @@
       "hosts": [
         "Allison Duettmann"
       ],
-      "episodeCount": 211,
-      "rssItems": 227,
-      "guestCount": 278,
-      "newItems": 0,
+      "episodeCount": 212,
+      "rssItems": 228,
+      "guestCount": 279,
+      "newItems": 1,
       "reusedItems": 227
     },
     {
@@ -118,8 +118,8 @@
       "episodeCount": 35,
       "rssItems": 46,
       "guestCount": 35,
-      "newItems": 1,
-      "reusedItems": 45
+      "newItems": 0,
+      "reusedItems": 46
     },
     {
       "id": "mlst",
@@ -127,10 +127,10 @@
       "hosts": [
         "Tim Scarfe"
       ],
-      "episodeCount": 176,
-      "rssItems": 273,
-      "guestCount": 172,
-      "newItems": 0,
+      "episodeCount": 177,
+      "rssItems": 274,
+      "guestCount": 173,
+      "newItems": 1,
       "reusedItems": 273
     },
     {
@@ -152,10 +152,10 @@
         "Logan Chipkin"
       ],
       "episodeCount": 18,
-      "rssItems": 40,
+      "rssItems": 41,
       "guestCount": 18,
       "newItems": 1,
-      "reusedItems": 39
+      "reusedItems": 40
     },
     {
       "id": "complexity",
@@ -173,11 +173,11 @@
       "hosts": [
         "Fanni Melles"
       ],
-      "episodeCount": 232,
-      "rssItems": 772,
-      "guestCount": 210,
-      "newItems": 5,
-      "reusedItems": 767
+      "episodeCount": 235,
+      "rssItems": 778,
+      "guestCount": 211,
+      "newItems": 6,
+      "reusedItems": 772
     },
     {
       "id": "tim-ferriss",
@@ -185,11 +185,11 @@
       "hosts": [
         "Tim Ferriss"
       ],
-      "episodeCount": 696,
-      "rssItems": 893,
-      "guestCount": 642,
+      "episodeCount": 697,
+      "rssItems": 894,
+      "guestCount": 645,
       "newItems": 1,
-      "reusedItems": 892
+      "reusedItems": 893
     },
     {
       "id": "arjun-khemani",
@@ -217,19 +217,19 @@
       "id": "a16z",
       "name": "The a16z Show",
       "hosts": [],
-      "episodeCount": 362,
+      "episodeCount": 367,
       "rssItems": 1000,
-      "guestCount": 282,
+      "guestCount": 286,
       "newItems": 7,
       "reusedItems": 993
     }
   ],
   "stats": {
-    "people": 3760,
-    "links": 4523,
-    "episodes": 4778,
+    "people": 3775,
+    "links": 4540,
+    "episodes": 4796,
     "newItems": 24,
-    "reusedItems": 6795,
+    "reusedItems": 6813,
     "extractor": "spacy+parsers",
     "defaultHops": 2,
     "defaultPath": [
@@ -243,7 +243,7 @@
       "id": "ricardo-lopes",
       "name": "Ricardo Lopes",
       "isHost": true,
-      "episodeCount": 1294,
+      "episodeCount": 1297,
       "podcasts": [
         "dissenter"
       ]
@@ -252,7 +252,7 @@
       "id": "tim-ferriss",
       "name": "Tim Ferriss",
       "isHost": true,
-      "episodeCount": 696,
+      "episodeCount": 697,
       "podcasts": [
         "tim-ferriss"
       ]
@@ -261,7 +261,7 @@
       "id": "lex-fridman",
       "name": "Lex Fridman",
       "isHost": true,
-      "episodeCount": 474,
+      "episodeCount": 475,
       "podcasts": [
         "lex-fridman"
       ]
@@ -270,7 +270,7 @@
       "id": "sean-carroll",
       "name": "Sean Carroll",
       "isHost": true,
-      "episodeCount": 354,
+      "episodeCount": 355,
       "podcasts": [
         "toe",
         "dissenter",
@@ -282,7 +282,7 @@
       "id": "curt-jaimungal",
       "name": "Curt Jaimungal",
       "isHost": true,
-      "episodeCount": 327,
+      "episodeCount": 328,
       "podcasts": [
         "toe"
       ]
@@ -308,7 +308,7 @@
       "id": "allison-duettmann",
       "name": "Allison Duettmann",
       "isHost": true,
-      "episodeCount": 247,
+      "episodeCount": 248,
       "podcasts": [
         "foresight",
         "existential-hope",
@@ -319,7 +319,7 @@
       "id": "fanni-melles",
       "name": "Fanni Melles",
       "isHost": true,
-      "episodeCount": 232,
+      "episodeCount": 235,
       "podcasts": [
         "wtf4cities"
       ]
@@ -328,7 +328,7 @@
       "id": "tim-scarfe",
       "name": "Tim Scarfe",
       "isHost": true,
-      "episodeCount": 176,
+      "episodeCount": 177,
       "podcasts": [
         "mlst"
       ]
@@ -337,7 +337,7 @@
       "id": "dwarkesh-patel",
       "name": "Dwarkesh Patel",
       "isHost": true,
-      "episodeCount": 127,
+      "episodeCount": 128,
       "podcasts": [
         "dwarkesh",
         "a16z"
@@ -533,6 +533,18 @@
       ]
     },
     {
+      "id": "chris-dixon",
+      "name": "Chris Dixon",
+      "isHost": false,
+      "episodeCount": 11,
+      "podcasts": [
+        "cwt",
+        "tim-ferriss",
+        "network-state",
+        "a16z"
+      ]
+    },
+    {
       "id": "noam-chomsky",
       "name": "Noam Chomsky",
       "isHost": false,
@@ -567,18 +579,6 @@
         "mindscape",
         "mlst",
         "tim-ferriss"
-      ]
-    },
-    {
-      "id": "chris-dixon",
-      "name": "Chris Dixon",
-      "isHost": false,
-      "episodeCount": 10,
-      "podcasts": [
-        "cwt",
-        "tim-ferriss",
-        "network-state",
-        "a16z"
       ]
     },
     {
@@ -1204,6 +1204,18 @@
       ]
     },
     {
+      "id": "nick-bostrom",
+      "name": "Nick Bostrom",
+      "isHost": false,
+      "episodeCount": 5,
+      "podcasts": [
+        "tokcast",
+        "lex-fridman",
+        "mindscape",
+        "a16z"
+      ]
+    },
+    {
       "id": "patricia-churchland",
       "name": "Patricia Churchland",
       "isHost": false,
@@ -1412,6 +1424,15 @@
       "podcasts": [
         "network-state",
         "a16z"
+      ]
+    },
+    {
+      "id": "bram-kin",
+      "name": "Bram Kin",
+      "isHost": false,
+      "episodeCount": 4,
+      "podcasts": [
+        "wtf4cities"
       ]
     },
     {
@@ -1722,6 +1743,17 @@
       ]
     },
     {
+      "id": "michael-tomasello",
+      "name": "Michael Tomasello",
+      "isHost": false,
+      "episodeCount": 4,
+      "podcasts": [
+        "dissenter",
+        "mindscape",
+        "mlst"
+      ]
+    },
+    {
       "id": "moein-nodehi",
       "name": "Moein Nodehi",
       "isHost": false,
@@ -1761,18 +1793,6 @@
         "mindscape",
         "cwt",
         "tim-ferriss"
-      ]
-    },
-    {
-      "id": "nick-bostrom",
-      "name": "Nick Bostrom",
-      "isHost": false,
-      "episodeCount": 4,
-      "podcasts": [
-        "tokcast",
-        "lex-fridman",
-        "mindscape",
-        "a16z"
       ]
     },
     {
@@ -2865,16 +2885,6 @@
       ]
     },
     {
-      "id": "michael-tomasello",
-      "name": "Michael Tomasello",
-      "isHost": false,
-      "episodeCount": 3,
-      "podcasts": [
-        "dissenter",
-        "mindscape"
-      ]
-    },
-    {
       "id": "michele-gelfand",
       "name": "Michele Gelfand",
       "isHost": false,
@@ -3904,15 +3914,6 @@
       "podcasts": [
         "mindscape",
         "cwt"
-      ]
-    },
-    {
-      "id": "bram-kin",
-      "name": "Bram Kin",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "wtf4cities"
       ]
     },
     {
@@ -5037,6 +5038,15 @@
       "episodeCount": 2,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "irina-rish",
+      "name": "Irina Rish",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "foresight"
       ]
     },
     {
@@ -6364,6 +6374,15 @@
       "podcasts": [
         "dwarkesh",
         "cwt"
+      ]
+    },
+    {
+      "id": "paul-christiano",
+      "name": "Paul Christiano",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "dwarkesh"
       ]
     },
     {
@@ -7724,6 +7743,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "adaptive-intelligence",
+      "name": "Adaptive Intelligence",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "foresight"
       ]
     },
     {
@@ -9671,6 +9699,15 @@
       ]
     },
     {
+      "id": "asymmetric-bets",
+      "name": "Asymmetric Bets",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "tim-ferriss"
+      ]
+    },
+    {
       "id": "athena-aktipis",
       "name": "Athena Aktipis",
       "isHost": false,
@@ -10118,6 +10155,15 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "ben-burgis",
+      "name": "Ben Burgis",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
       ]
     },
     {
@@ -11045,6 +11091,15 @@
       "episodeCount": 1,
       "podcasts": [
         "mindscape"
+      ]
+    },
+    {
+      "id": "brian-mccullough",
+      "name": "Brian McCullough",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
       ]
     },
     {
@@ -15557,6 +15612,15 @@
       ]
     },
     {
+      "id": "effectiveness-over-efficiency",
+      "name": "Effectiveness Over Efficiency",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "tim-ferriss"
+      ]
+    },
+    {
       "id": "effortless-stoicism",
       "name": "Effortless Stoicism",
       "isHost": false,
@@ -16601,6 +16665,15 @@
       ]
     },
     {
+      "id": "first-person-labs-ken-liu",
+      "name": "First Person Labs’ Ken Liu",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
+      ]
+    },
+    {
       "id": "flowers-beautiful",
       "name": "Flowers Beautiful",
       "isHost": false,
@@ -17561,6 +17634,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "graham-alabaster",
+      "name": "Graham Alabaster",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "wtf4cities"
       ]
     },
     {
@@ -18635,6 +18717,15 @@
       ]
     },
     {
+      "id": "identity-diversification",
+      "name": "Identity Diversification",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "tim-ferriss"
+      ]
+    },
+    {
       "id": "igor-grossmann",
       "name": "Igor Grossmann",
       "isHost": false,
@@ -18830,15 +18921,6 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
-      ]
-    },
-    {
-      "id": "irina-rish",
-      "name": "Irina Rish",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "foresight"
       ]
     },
     {
@@ -20162,6 +20244,15 @@
       "episodeCount": 1,
       "podcasts": [
         "foresight"
+      ]
+    },
+    {
+      "id": "jewel-heists",
+      "name": "Jewel Heists",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "lex-fridman"
       ]
     },
     {
@@ -21557,6 +21648,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "karen-lutfey-spencer",
+      "name": "Karen Lutfey Spencer",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "mindscape"
       ]
     },
     {
@@ -23981,6 +24081,15 @@
       ]
     },
     {
+      "id": "mariska-kret",
+      "name": "Mariska Kret",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
+      ]
+    },
+    {
       "id": "marissa-harrison",
       "name": "Marissa Harrison",
       "isHost": false,
@@ -25484,6 +25593,15 @@
       ]
     },
     {
+      "id": "mikhail-gromov",
+      "name": "Mikhail Gromov",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "toe"
+      ]
+    },
+    {
       "id": "mikkel-borch-jacobsen",
       "name": "Mikkel Borch-Jacobsen",
       "isHost": false,
@@ -26969,6 +27087,15 @@
       ]
     },
     {
+      "id": "openai-life-sciences",
+      "name": "OpenAI Life Sciences",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
+      ]
+    },
+    {
       "id": "openai-researchers",
       "name": "OpenAI Researchers",
       "isHost": false,
@@ -27263,15 +27390,6 @@
       "episodeCount": 1,
       "podcasts": [
         "wtf4cities"
-      ]
-    },
-    {
-      "id": "paul-christiano",
-      "name": "Paul Christiano",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "dwarkesh"
       ]
     },
     {
@@ -28631,6 +28749,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "recursive-self-improvement",
+      "name": "Recursive Self-Improvement",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
       ]
     },
     {
@@ -32240,6 +32367,15 @@
       "episodeCount": 1,
       "podcasts": [
         "tim-ferriss"
+      ]
+    },
+    {
+      "id": "tadeg-quillien",
+      "name": "Tadeg Quillien",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
       ]
     },
     {
@@ -36644,6 +36780,37 @@
       ]
     },
     {
+      "source": "bram-kin",
+      "target": "fanni-melles",
+      "value": 4,
+      "episodes": [
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "A place for logistics in livable cities - Bram Kin (482)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/A-place-for-logistics-in-livable-cities---Bram-Kin-482-e3qo1mm"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "A mix of logistics solutions, not one fix - Bram Kin (482)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/A-mix-of-logistics-solutions--not-one-fix---Bram-Kin-482-e3qo1hp"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Same curb: unloading zone, then terrace - Bram Kin (482)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Same-curb-unloading-zone--then-terrace---Bram-Kin-482-e3qo1g0"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Redesign now shapes the next 50 years - Bram Kin (482)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Redesign-now-shapes-the-next-50-years---Bram-Kin-482-e3qo1di"
+        }
+      ]
+    },
+    {
       "source": "bren-brown",
       "target": "tim-ferriss",
       "value": 4,
@@ -40596,6 +40763,25 @@
     },
     {
       "source": "allison-duettmann",
+      "target": "irina-rish",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Beyond Scaling: Toward Continual and Adaptive Intelligence | Irina Rish",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/beyond-scaling-toward-continual-and-adaptive-intelligence-ir"
+        },
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Irina Rish | AI & Scale",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/irina-rish-ai-scale"
+        }
+      ]
+    },
+    {
+      "source": "allison-duettmann",
       "target": "juan-benet",
       "value": 2,
       "episodes": [
@@ -41522,25 +41708,6 @@
           "podcastId": "tim-ferriss",
           "title": "#571: Boyd Varty — The Lion Tracker's Guide to Life",
           "url": "gid://art19-episode-locator/V0/t1g807WlUJ0kp3Wr7txYkwpN10P8honKbXF7cc4RrhA"
-        }
-      ]
-    },
-    {
-      "source": "bram-kin",
-      "target": "fanni-melles",
-      "value": 2,
-      "episodes": [
-        {
-          "podcast": "WTF4Cities",
-          "podcastId": "wtf4cities",
-          "title": "Same curb: unloading zone, then terrace - Bram Kin (482)",
-          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Same-curb-unloading-zone--then-terrace---Bram-Kin-482-e3qo1g0"
-        },
-        {
-          "podcast": "WTF4Cities",
-          "podcastId": "wtf4cities",
-          "title": "Redesign now shapes the next 50 years - Bram Kin (482)",
-          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Redesign-now-shapes-the-next-50-years---Bram-Kin-482-e3qo1di"
         }
       ]
     },
@@ -43346,6 +43513,25 @@
           "podcastId": "dwarkesh",
           "title": "Mark Zuckerberg — Llama 3, $10B models, Caesar Augustus, & 1 GW datacenters",
           "url": "https://www.dwarkesh.com/p/mark-zuckerberg"
+        }
+      ]
+    },
+    {
+      "source": "dwarkesh-patel",
+      "target": "paul-christiano",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Dwarkesh Podcast",
+          "podcastId": "dwarkesh",
+          "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+          "url": "https://www.dwarkesh.com/p/paul-christiano-2"
+        },
+        {
+          "podcast": "Dwarkesh Podcast",
+          "podcastId": "dwarkesh",
+          "title": "Paul Christiano — Preventing an AI takeover",
+          "url": "https://www.dwarkesh.com/p/paul-christiano"
         }
       ]
     },
@@ -48207,6 +48393,32 @@
       ]
     },
     {
+      "source": "adaptive-intelligence",
+      "target": "allison-duettmann",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Beyond Scaling: Toward Continual and Adaptive Intelligence | Irina Rish",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/beyond-scaling-toward-continual-and-adaptive-intelligence-ir"
+        }
+      ]
+    },
+    {
+      "source": "adaptive-intelligence",
+      "target": "irina-rish",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Beyond Scaling: Toward Continual and Adaptive Intelligence | Irina Rish",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/beyond-scaling-toward-continual-and-adaptive-intelligence-ir"
+        }
+      ]
+    },
+    {
       "source": "addy-pross",
       "target": "sean-carroll",
       "value": 1,
@@ -50868,19 +51080,6 @@
           "podcastId": "foresight",
           "title": "Jeff Sebo | Investigating Digital Minds",
           "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/jeff-sebo-investigating-digital-minds"
-        }
-      ]
-    },
-    {
-      "source": "allison-duettmann",
-      "target": "irina-rish",
-      "value": 1,
-      "episodes": [
-        {
-          "podcast": "Foresight Institute Radio",
-          "podcastId": "foresight",
-          "title": "Irina Rish | AI & Scale",
-          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/irina-rish-ai-scale"
         }
       ]
     },
@@ -55201,6 +55400,45 @@
       ]
     },
     {
+      "source": "asymmetric-bets",
+      "target": "effectiveness-over-efficiency",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
+        }
+      ]
+    },
+    {
+      "source": "asymmetric-bets",
+      "target": "identity-diversification",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
+        }
+      ]
+    },
+    {
+      "source": "asymmetric-bets",
+      "target": "tim-ferriss",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
+        }
+      ]
+    },
+    {
       "source": "athena-aktipis",
       "target": "ricardo-lopes",
       "value": 1,
@@ -56393,6 +56631,19 @@
           "podcastId": "lex-fridman",
           "title": "#242 – Ben Askren: Wrestling and MMA",
           "url": "https://lexfridman.com/ben-askren/?utm_source=rss&utm_medium=rss&utm_campaign=ben-askren"
+        }
+      ]
+    },
+    {
+      "source": "ben-burgis",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1333 Ben Burgis - The Blueprint: How Socialism Can Work in the Real World",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1333-Ben-Burgis---The-Blueprint-How-Socialism-Can-Work-in-the-Real-World-e3rm50g"
         }
       ]
     },
@@ -58603,6 +58854,19 @@
           "podcastId": "mindscape",
           "title": "239 | Brian Lowery on the Social Self",
           "url": "https://1d1ac211-8392-45fe-82db-99fa7f77076e.libsyn.com/239-brian-lowery-on-the-social-self"
+        }
+      ]
+    },
+    {
+      "source": "brian-mccullough",
+      "target": "chris-dixon",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The a16z Show",
+          "podcastId": "a16z",
+          "title": "Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)",
+          "url": "https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt"
         }
       ]
     },
@@ -64159,6 +64423,19 @@
     },
     {
       "source": "curt-jaimungal",
+      "target": "mikhail-gromov",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Mikhail Gromov: The Math That Life Is (Still) Missing",
+          "url": "7d6e9ed6-e601-11f1-bbb9-73ffdcb27676"
+        }
+      ]
+    },
+    {
+      "source": "curt-jaimungal",
       "target": "mind-upload",
       "value": 1,
       "episodes": [
@@ -68878,19 +69155,6 @@
     },
     {
       "source": "dwarkesh-patel",
-      "target": "paul-christiano",
-      "value": 1,
-      "episodes": [
-        {
-          "podcast": "Dwarkesh Podcast",
-          "podcastId": "dwarkesh",
-          "title": "Paul Christiano — Preventing an AI takeover",
-          "url": "https://www.dwarkesh.com/p/paul-christiano"
-        }
-      ]
-    },
-    {
-      "source": "dwarkesh-patel",
       "target": "phil-trammell",
       "value": 1,
       "episodes": [
@@ -69601,6 +69865,32 @@
           "podcastId": "mlst",
           "title": "#99 - CARLA CREMER & IGOR KRAWCZUK - X-Risk, Governance, Effective Altruism",
           "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/99---CARLA-CREMER--IGOR-KRAWCZUK---X-Risk--Governance--Effective-Altruism-e1ugl0o"
+        }
+      ]
+    },
+    {
+      "source": "effectiveness-over-efficiency",
+      "target": "identity-diversification",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
+        }
+      ]
+    },
+    {
+      "source": "effectiveness-over-efficiency",
+      "target": "tim-ferriss",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
         }
       ]
     },
@@ -71265,6 +71555,19 @@
           "podcastId": "wtf4cities",
           "title": "320I_Glenn Drew, CEO of SQUIZZ.COM, TOTECS and Connected Built",
           "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/320I_Glenn-Drew--CEO-of-SQUIZZ-COM--TOTECS-and-Connected-Built-e2vun0l"
+        }
+      ]
+    },
+    {
+      "source": "fanni-melles",
+      "target": "graham-alabaster",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Services cost 200 times more in rural areas - Graham Alabaster (484)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Services-cost-200-times-more-in-rural-areas---Graham-Alabaster-484-e3sln4g"
         }
       ]
     },
@@ -76404,6 +76707,19 @@
       ]
     },
     {
+      "source": "identity-diversification",
+      "target": "tim-ferriss",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "url": "gid://art19-episode-locator/V0/QW0ysW9go_kK1rcRasfYhISoxrRPHa19aUjAywmV0sk"
+        }
+      ]
+    },
+    {
       "source": "igor-grossmann",
       "target": "ricardo-lopes",
       "value": 1,
@@ -78757,6 +79073,19 @@
       ]
     },
     {
+      "source": "jewel-heists",
+      "target": "lex-fridman",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Lex Fridman Podcast",
+          "podcastId": "lex-fridman",
+          "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
+          "url": "https://lexfridman.com/larry-lawton/?utm_source=rss&utm_medium=rss&utm_campaign=larry-lawton"
+        }
+      ]
+    },
+    {
       "source": "jhumpa-lahiri",
       "target": "tyler-cowen",
       "value": 1,
@@ -80859,6 +81188,19 @@
           "podcastId": "mindscape",
           "title": "314 | Karen Lloyd on the Deep Underground Biosphere",
           "url": "https://1d1ac211-8392-45fe-82db-99fa7f77076e.libsyn.com/314-karen-lloyd-on-the-deep-underground-biosphere"
+        }
+      ]
+    },
+    {
+      "source": "karen-lutfey-spencer",
+      "target": "sean-carroll",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Mindscape",
+          "podcastId": "mindscape",
+          "title": "375 | Karen Lutfey Spencer on Dying and How to Prepare for It",
+          "url": "https://preposterousuniverse.com/podcast/2026/11/23/375-karen-lutfey-spencer-on-dying-and-how-to-prepare-for-it/"
         }
       ]
     },
@@ -86297,6 +86639,19 @@
       ]
     },
     {
+      "source": "mariska-kret",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1334 Mariska Kret: Emotional Expression in Great Apes",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1334-Mariska-Kret-Emotional-Expression-in-Great-Apes-e3l8t9u"
+        }
+      ]
+    },
+    {
       "source": "marissa-harrison",
       "target": "ricardo-lopes",
       "value": 1,
@@ -88061,6 +88416,19 @@
           "podcastId": "mindscape",
           "title": "225 | Michael Tomasello on The Social Origins of Cognition and Agency",
           "url": "https://1d1ac211-8392-45fe-82db-99fa7f77076e.libsyn.com/225-michael-tomasello-on-the-social-origins-of-cognition-and-agency"
+        }
+      ]
+    },
+    {
+      "source": "michael-tomasello",
+      "target": "tim-scarfe",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Machine Learning Street Talk",
+          "podcastId": "mlst",
+          "title": "What It Would Actually Take for a Machine to Have Agency (Michael Tomasello)",
+          "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/What-It-Would-Actually-Take-for-a-Machine-to-Have-Agency-Michael-Tomasello-e3sm6qn"
         }
       ]
     },
@@ -94249,6 +94617,19 @@
           "podcastId": "dissenter",
           "title": "#571 Sónia Frota: Aquisição de Linguagem, Prosódia, o Baby Lab, e o Português",
           "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/571-Snia-Frota-Aquisio-de-Linguagem--Prosdia--o-Baby-Lab--e-o-Portugus-e17r723"
+        }
+      ]
+    },
+    {
+      "source": "ricardo-lopes",
+      "target": "tadeg-quillien",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1335 Tadeg Quillien: How People Think About Intentions and Causes",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1335-Tadeg-Quillien-How-People-Think-About-Intentions-and-Causes-e3havsd"
         }
       ]
     },
