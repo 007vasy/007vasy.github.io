@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T16:39:03Z",
+  "generatedAt": "2026-11-30T17:33:54Z",
   "defaultFrom": "Eric Smith",
   "defaultTo": "Chiara Marletto",
   "podcasts": [
@@ -9,10 +9,10 @@
       "hosts": [
         "Dwarkesh Patel"
       ],
-      "episodeCount": 127,
-      "rssItems": 147,
-      "guestCount": 106,
-      "newItems": 1,
+      "episodeCount": 128,
+      "rssItems": 149,
+      "guestCount": 107,
+      "newItems": 3,
       "reusedItems": 146
     },
     {
@@ -21,11 +21,11 @@
       "hosts": [
         "Curt Jaimungal"
       ],
-      "episodeCount": 328,
-      "rssItems": 374,
+      "episodeCount": 329,
+      "rssItems": 375,
       "guestCount": 230,
       "newItems": 1,
-      "reusedItems": 373
+      "reusedItems": 374
     },
     {
       "id": "dissenter",
@@ -33,11 +33,11 @@
       "hosts": [
         "Ricardo Lopes"
       ],
-      "episodeCount": 1297,
-      "rssItems": 1329,
-      "guestCount": 1094,
+      "episodeCount": 1300,
+      "rssItems": 1332,
+      "guestCount": 1096,
       "newItems": 3,
-      "reusedItems": 1326
+      "reusedItems": 1329
     },
     {
       "id": "jim-rutt",
@@ -55,10 +55,10 @@
       "hosts": [
         "Brett Hall"
       ],
-      "episodeCount": 46,
-      "rssItems": 273,
+      "episodeCount": 47,
+      "rssItems": 274,
       "guestCount": 29,
-      "newItems": 0,
+      "newItems": 1,
       "reusedItems": 273
     },
     {
@@ -70,8 +70,8 @@
       "episodeCount": 475,
       "rssItems": 505,
       "guestCount": 412,
-      "newItems": 1,
-      "reusedItems": 504
+      "newItems": 0,
+      "reusedItems": 505
     },
     {
       "id": "mindscape",
@@ -79,11 +79,11 @@
       "hosts": [
         "Sean Carroll"
       ],
-      "episodeCount": 350,
-      "rssItems": 454,
-      "guestCount": 353,
+      "episodeCount": 351,
+      "rssItems": 455,
+      "guestCount": 354,
       "newItems": 1,
-      "reusedItems": 453
+      "reusedItems": 454
     },
     {
       "id": "cwt",
@@ -91,10 +91,10 @@
       "hosts": [
         "Tyler Cowen"
       ],
-      "episodeCount": 296,
-      "rssItems": 307,
-      "guestCount": 276,
-      "newItems": 0,
+      "episodeCount": 297,
+      "rssItems": 308,
+      "guestCount": 277,
+      "newItems": 1,
       "reusedItems": 307
     },
     {
@@ -103,11 +103,11 @@
       "hosts": [
         "Allison Duettmann"
       ],
-      "episodeCount": 212,
-      "rssItems": 228,
-      "guestCount": 279,
+      "episodeCount": 213,
+      "rssItems": 229,
+      "guestCount": 280,
       "newItems": 1,
-      "reusedItems": 227
+      "reusedItems": 228
     },
     {
       "id": "existential-hope",
@@ -130,8 +130,8 @@
       "episodeCount": 177,
       "rssItems": 274,
       "guestCount": 173,
-      "newItems": 1,
-      "reusedItems": 273
+      "newItems": 0,
+      "reusedItems": 274
     },
     {
       "id": "fallible-animals",
@@ -152,10 +152,10 @@
         "Logan Chipkin"
       ],
       "episodeCount": 18,
-      "rssItems": 41,
+      "rssItems": 42,
       "guestCount": 18,
       "newItems": 1,
-      "reusedItems": 40
+      "reusedItems": 41
     },
     {
       "id": "complexity",
@@ -173,11 +173,11 @@
       "hosts": [
         "Fanni Melles"
       ],
-      "episodeCount": 235,
-      "rssItems": 778,
+      "episodeCount": 237,
+      "rssItems": 782,
       "guestCount": 211,
-      "newItems": 6,
-      "reusedItems": 772
+      "newItems": 4,
+      "reusedItems": 778
     },
     {
       "id": "tim-ferriss",
@@ -185,11 +185,11 @@
       "hosts": [
         "Tim Ferriss"
       ],
-      "episodeCount": 697,
-      "rssItems": 894,
+      "episodeCount": 698,
+      "rssItems": 895,
       "guestCount": 645,
       "newItems": 1,
-      "reusedItems": 893
+      "reusedItems": 894
     },
     {
       "id": "arjun-khemani",
@@ -197,9 +197,11 @@
       "hosts": [
         "Arjun Khemani"
       ],
-      "episodeCount": 0,
-      "guestCount": 0,
-      "error": "failed to fetch https://api.substack.com/feed/podcast/847348.rss: HTTP Error 403: Forbidden"
+      "episodeCount": 48,
+      "rssItems": 48,
+      "guestCount": 48,
+      "newItems": 2,
+      "reusedItems": 46
     },
     {
       "id": "network-state",
@@ -217,19 +219,19 @@
       "id": "a16z",
       "name": "The a16z Show",
       "hosts": [],
-      "episodeCount": 367,
+      "episodeCount": 370,
       "rssItems": 1000,
-      "guestCount": 286,
+      "guestCount": 288,
       "newItems": 7,
       "reusedItems": 993
     }
   ],
   "stats": {
-    "people": 3775,
-    "links": 4540,
-    "episodes": 4796,
-    "newItems": 24,
-    "reusedItems": 6813,
+    "people": 3812,
+    "links": 4599,
+    "episodes": 4859,
+    "newItems": 26,
+    "reusedItems": 6875,
     "extractor": "spacy+parsers",
     "defaultHops": 2,
     "defaultPath": [
@@ -243,7 +245,7 @@
       "id": "ricardo-lopes",
       "name": "Ricardo Lopes",
       "isHost": true,
-      "episodeCount": 1297,
+      "episodeCount": 1300,
       "podcasts": [
         "dissenter"
       ]
@@ -252,7 +254,7 @@
       "id": "tim-ferriss",
       "name": "Tim Ferriss",
       "isHost": true,
-      "episodeCount": 697,
+      "episodeCount": 698,
       "podcasts": [
         "tim-ferriss"
       ]
@@ -270,7 +272,7 @@
       "id": "sean-carroll",
       "name": "Sean Carroll",
       "isHost": true,
-      "episodeCount": 355,
+      "episodeCount": 356,
       "podcasts": [
         "toe",
         "dissenter",
@@ -282,7 +284,7 @@
       "id": "curt-jaimungal",
       "name": "Curt Jaimungal",
       "isHost": true,
-      "episodeCount": 328,
+      "episodeCount": 329,
       "podcasts": [
         "toe"
       ]
@@ -291,7 +293,7 @@
       "id": "tyler-cowen",
       "name": "Tyler Cowen",
       "isHost": true,
-      "episodeCount": 309,
+      "episodeCount": 310,
       "podcasts": [
         "dwarkesh",
         "toe",
@@ -308,7 +310,7 @@
       "id": "allison-duettmann",
       "name": "Allison Duettmann",
       "isHost": true,
-      "episodeCount": 248,
+      "episodeCount": 249,
       "podcasts": [
         "foresight",
         "existential-hope",
@@ -319,7 +321,7 @@
       "id": "fanni-melles",
       "name": "Fanni Melles",
       "isHost": true,
-      "episodeCount": 235,
+      "episodeCount": 237,
       "podcasts": [
         "wtf4cities"
       ]
@@ -337,10 +339,30 @@
       "id": "dwarkesh-patel",
       "name": "Dwarkesh Patel",
       "isHost": true,
-      "episodeCount": 128,
+      "episodeCount": 129,
       "podcasts": [
         "dwarkesh",
         "a16z"
+      ]
+    },
+    {
+      "id": "arjun-khemani",
+      "name": "Arjun Khemani",
+      "isHost": true,
+      "episodeCount": 49,
+      "podcasts": [
+        "arjun-khemani",
+        "network-state"
+      ]
+    },
+    {
+      "id": "brett-hall",
+      "name": "Brett Hall",
+      "isHost": true,
+      "episodeCount": 49,
+      "podcasts": [
+        "tokcast",
+        "arjun-khemani"
       ]
     },
     {
@@ -355,15 +377,6 @@
         "tim-ferriss",
         "network-state",
         "a16z"
-      ]
-    },
-    {
-      "id": "brett-hall",
-      "name": "Brett Hall",
-      "isHost": true,
-      "episodeCount": 46,
-      "podcasts": [
-        "tokcast"
       ]
     },
     {
@@ -394,18 +407,19 @@
       "id": "logan-chipkin",
       "name": "Logan Chipkin",
       "isHost": true,
-      "episodeCount": 31,
+      "episodeCount": 32,
       "podcasts": [
         "fallible-animals",
         "conjecture",
-        "wtf4cities"
+        "wtf4cities",
+        "arjun-khemani"
       ]
     },
     {
       "id": "david-deutsch",
       "name": "David Deutsch",
       "isHost": false,
-      "episodeCount": 22,
+      "episodeCount": 24,
       "podcasts": [
         "dwarkesh",
         "toe",
@@ -416,14 +430,15 @@
         "existential-hope",
         "fallible-animals",
         "conjecture",
-        "tim-ferriss"
+        "tim-ferriss",
+        "arjun-khemani"
       ]
     },
     {
       "id": "michael-levin",
       "name": "Michael Levin",
       "isHost": false,
-      "episodeCount": 18,
+      "episodeCount": 19,
       "podcasts": [
         "toe",
         "dissenter",
@@ -431,7 +446,8 @@
         "lex-fridman",
         "mindscape",
         "foresight",
-        "tim-ferriss"
+        "tim-ferriss",
+        "arjun-khemani"
       ]
     },
     {
@@ -448,6 +464,23 @@
         "foresight",
         "wtf4cities",
         "a16z"
+      ]
+    },
+    {
+      "id": "chiara-marletto",
+      "name": "Chiara Marletto",
+      "isHost": false,
+      "episodeCount": 13,
+      "podcasts": [
+        "toe",
+        "dissenter",
+        "tokcast",
+        "mindscape",
+        "foresight",
+        "fallible-animals",
+        "conjecture",
+        "wtf4cities",
+        "arjun-khemani"
       ]
     },
     {
@@ -480,22 +513,6 @@
       "episodeCount": 12,
       "podcasts": [
         "tim-ferriss"
-      ]
-    },
-    {
-      "id": "chiara-marletto",
-      "name": "Chiara Marletto",
-      "isHost": false,
-      "episodeCount": 12,
-      "podcasts": [
-        "toe",
-        "dissenter",
-        "tokcast",
-        "mindscape",
-        "foresight",
-        "fallible-animals",
-        "conjecture",
-        "wtf4cities"
       ]
     },
     {
@@ -582,6 +599,15 @@
       ]
     },
     {
+      "id": "henry-shukman",
+      "name": "Henry Shukman",
+      "isHost": false,
+      "episodeCount": 10,
+      "podcasts": [
+        "tim-ferriss"
+      ]
+    },
+    {
       "id": "seth-godin",
       "name": "Seth Godin",
       "isHost": false,
@@ -600,15 +626,6 @@
         "toe",
         "dissenter",
         "lex-fridman",
-        "tim-ferriss"
-      ]
-    },
-    {
-      "id": "henry-shukman",
-      "name": "Henry Shukman",
-      "isHost": false,
-      "episodeCount": 9,
-      "podcasts": [
         "tim-ferriss"
       ]
     },
@@ -654,6 +671,16 @@
       ]
     },
     {
+      "id": "naval-ravikant",
+      "name": "Naval Ravikant",
+      "isHost": false,
+      "episodeCount": 8,
+      "podcasts": [
+        "tim-ferriss",
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "reid-hoffman",
       "name": "Reid Hoffman",
       "isHost": false,
@@ -662,6 +689,17 @@
         "cwt",
         "tim-ferriss",
         "a16z"
+      ]
+    },
+    {
+      "id": "sam-harris",
+      "name": "Sam Harris",
+      "isHost": false,
+      "episodeCount": 8,
+      "podcasts": [
+        "tokcast",
+        "lex-fridman",
+        "tim-ferriss"
       ]
     },
     {
@@ -686,6 +724,17 @@
       "episodeCount": 8,
       "podcasts": [
         "a16z"
+      ]
+    },
+    {
+      "id": "tim-maudlin",
+      "name": "Tim Maudlin",
+      "isHost": false,
+      "episodeCount": 8,
+      "podcasts": [
+        "toe",
+        "dissenter",
+        "mindscape"
       ]
     },
     {
@@ -729,6 +778,18 @@
         "lex-fridman",
         "mindscape",
         "mlst"
+      ]
+    },
+    {
+      "id": "jason-crawford",
+      "name": "Jason Crawford",
+      "isHost": false,
+      "episodeCount": 7,
+      "podcasts": [
+        "dwarkesh",
+        "foresight",
+        "existential-hope",
+        "arjun-khemani"
       ]
     },
     {
@@ -791,6 +852,17 @@
       ]
     },
     {
+      "id": "richard-wolff",
+      "name": "Richard Wolff",
+      "isHost": false,
+      "episodeCount": 7,
+      "podcasts": [
+        "toe",
+        "dissenter",
+        "lex-fridman"
+      ]
+    },
+    {
       "id": "rick-rubin",
       "name": "Rick Rubin",
       "isHost": false,
@@ -800,17 +872,6 @@
         "cwt",
         "tim-ferriss",
         "a16z"
-      ]
-    },
-    {
-      "id": "sam-harris",
-      "name": "Sam Harris",
-      "isHost": false,
-      "episodeCount": 7,
-      "podcasts": [
-        "tokcast",
-        "lex-fridman",
-        "tim-ferriss"
       ]
     },
     {
@@ -833,17 +894,6 @@
       "episodeCount": 7,
       "podcasts": [
         "dwarkesh"
-      ]
-    },
-    {
-      "id": "tim-maudlin",
-      "name": "Tim Maudlin",
-      "isHost": false,
-      "episodeCount": 7,
-      "podcasts": [
-        "toe",
-        "dissenter",
-        "mindscape"
       ]
     },
     {
@@ -929,17 +979,6 @@
       ]
     },
     {
-      "id": "jason-crawford",
-      "name": "Jason Crawford",
-      "isHost": false,
-      "episodeCount": 6,
-      "podcasts": [
-        "dwarkesh",
-        "foresight",
-        "existential-hope"
-      ]
-    },
-    {
       "id": "jordan-peterson",
       "name": "Jordan Peterson",
       "isHost": false,
@@ -1006,15 +1045,6 @@
       ]
     },
     {
-      "id": "naval-ravikant",
-      "name": "Naval Ravikant",
-      "isHost": false,
-      "episodeCount": 6,
-      "podcasts": [
-        "tim-ferriss"
-      ]
-    },
-    {
       "id": "peter-attia",
       "name": "Peter Attia",
       "isHost": false,
@@ -1024,14 +1054,15 @@
       ]
     },
     {
-      "id": "richard-wolff",
-      "name": "Richard Wolff",
+      "id": "ray-dalio",
+      "name": "Ray Dalio",
       "isHost": false,
       "episodeCount": 6,
       "podcasts": [
-        "toe",
-        "dissenter",
-        "lex-fridman"
+        "lex-fridman",
+        "cwt",
+        "tim-ferriss",
+        "a16z"
       ]
     },
     {
@@ -1141,6 +1172,18 @@
         "dissenter",
         "lex-fridman",
         "mindscape"
+      ]
+    },
+    {
+      "id": "julian-barbour",
+      "name": "Julian Barbour",
+      "isHost": false,
+      "episodeCount": 5,
+      "podcasts": [
+        "toe",
+        "tokcast",
+        "conjecture",
+        "arjun-khemani"
       ]
     },
     {
@@ -1268,17 +1311,6 @@
         "dissenter",
         "lex-fridman",
         "mindscape",
-        "tim-ferriss"
-      ]
-    },
-    {
-      "id": "ray-dalio",
-      "name": "Ray Dalio",
-      "isHost": false,
-      "episodeCount": 5,
-      "podcasts": [
-        "lex-fridman",
-        "cwt",
         "tim-ferriss"
       ]
     },
@@ -1695,17 +1727,6 @@
       ]
     },
     {
-      "id": "julian-barbour",
-      "name": "Julian Barbour",
-      "isHost": false,
-      "episodeCount": 4,
-      "podcasts": [
-        "toe",
-        "tokcast",
-        "conjecture"
-      ]
-    },
-    {
       "id": "laetitia-dablanc",
       "name": "Laetitia Dablanc",
       "isHost": false,
@@ -1890,6 +1911,17 @@
       ]
     },
     {
+      "id": "samo-burja",
+      "name": "Samo Burja",
+      "isHost": false,
+      "episodeCount": 4,
+      "podcasts": [
+        "foresight",
+        "arjun-khemani",
+        "a16z"
+      ]
+    },
+    {
       "id": "stephen-kotkin",
       "name": "Stephen Kotkin",
       "isHost": false,
@@ -2071,6 +2103,17 @@
       "podcasts": [
         "dissenter",
         "mindscape"
+      ]
+    },
+    {
+      "id": "aubrey-de-grey",
+      "name": "Aubrey de Grey",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "dissenter",
+        "foresight",
+        "arjun-khemani"
       ]
     },
     {
@@ -2269,6 +2312,16 @@
       "podcasts": [
         "toe",
         "mindscape",
+        "mlst"
+      ]
+    },
+    {
+      "id": "daniel-kokotajlo",
+      "name": "Daniel Kokotajlo",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "dwarkesh",
         "mlst"
       ]
     },
@@ -2495,6 +2548,15 @@
       ]
     },
     {
+      "id": "graham-alabaster",
+      "name": "Graham Alabaster",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "wtf4cities"
+      ]
+    },
+    {
       "id": "gregory-chaitin",
       "name": "Gregory Chaitin",
       "isHost": false,
@@ -2662,6 +2724,16 @@
       "podcasts": [
         "lex-fridman",
         "a16z"
+      ]
+    },
+    {
+      "id": "karl-pfleger",
+      "name": "Karl Pfleger",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "foresight",
+        "arjun-khemani"
       ]
     },
     {
@@ -3141,16 +3213,6 @@
       ]
     },
     {
-      "id": "samo-burja",
-      "name": "Samo Burja",
-      "isHost": false,
-      "episodeCount": 3,
-      "podcasts": [
-        "foresight",
-        "a16z"
-      ]
-    },
-    {
       "id": "simon-blackburn",
       "name": "Simon Blackburn",
       "isHost": false,
@@ -3309,6 +3371,16 @@
       "podcasts": [
         "lex-fridman",
         "mlst"
+      ]
+    },
+    {
+      "id": "yaron-brook",
+      "name": "Yaron Brook",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "lex-fridman",
+        "arjun-khemani"
       ]
     },
     {
@@ -3745,16 +3817,6 @@
       "podcasts": [
         "foresight",
         "mlst"
-      ]
-    },
-    {
-      "id": "aubrey-de-grey",
-      "name": "Aubrey de Grey",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "dissenter",
-        "foresight"
       ]
     },
     {
@@ -4300,15 +4362,6 @@
       ]
     },
     {
-      "id": "daniel-kokotajlo",
-      "name": "Daniel Kokotajlo",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "mlst"
-      ]
-    },
-    {
       "id": "daniel-lieberman",
       "name": "Daniel Lieberman",
       "isHost": false,
@@ -4390,6 +4443,15 @@
       "episodeCount": 2,
       "podcasts": [
         "cwt"
+      ]
+    },
+    {
+      "id": "david-d-friedman",
+      "name": "David D. Friedman",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -5193,6 +5255,15 @@
       ]
     },
     {
+      "id": "jennifer-bailey",
+      "name": "Jennifer Bailey",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "a16z"
+      ]
+    },
+    {
       "id": "jennifer-burns",
       "name": "Jennifer Burns",
       "isHost": false,
@@ -5273,6 +5344,16 @@
       "episodeCount": 2,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "jim-o-shaughnessy",
+      "name": "Jim O'Shaughnessy",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "existential-hope",
+        "arjun-khemani"
       ]
     },
     {
@@ -5498,15 +5579,6 @@
       "podcasts": [
         "dissenter",
         "mindscape"
-      ]
-    },
-    {
-      "id": "karl-pfleger",
-      "name": "Karl Pfleger",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "foresight"
       ]
     },
     {
@@ -5985,6 +6057,16 @@
       ]
     },
     {
+      "id": "max-more",
+      "name": "Max More",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "foresight",
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "mechanistic-interpretability",
       "name": "Mechanistic Interpretability",
       "isHost": false,
@@ -6299,6 +6381,16 @@
       "podcasts": [
         "dissenter",
         "mindscape"
+      ]
+    },
+    {
+      "id": "niklas-anzinger",
+      "name": "Niklas Anzinger",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "wtf4cities",
+        "arjun-khemani"
       ]
     },
     {
@@ -6826,6 +6918,16 @@
       ]
     },
     {
+      "id": "sarah-fitz-claridge",
+      "name": "Sarah Fitz-Claridge",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "dwarkesh",
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "satya-nadella",
       "name": "Satya Nadella",
       "isHost": false,
@@ -6842,6 +6944,15 @@
       "podcasts": [
         "dissenter",
         "mindscape"
+      ]
+    },
+    {
+      "id": "sean-bowe",
+      "name": "Sean Bowe",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -7245,6 +7356,16 @@
       ]
     },
     {
+      "id": "tom-hyde",
+      "name": "Tom Hyde",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "conjecture",
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "tony-fadell",
       "name": "Tony Fadell",
       "isHost": false,
@@ -7343,15 +7464,6 @@
       "episodeCount": 2,
       "podcasts": [
         "toe"
-      ]
-    },
-    {
-      "id": "yaron-brook",
-      "name": "Yaron Brook",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "lex-fridman"
       ]
     },
     {
@@ -7491,6 +7603,15 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "aastha-jain",
+      "name": "Aastha Jain",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -8880,6 +9001,15 @@
       ]
     },
     {
+      "id": "andrew-kirby",
+      "name": "Andrew Kirby",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "andrew-knoll",
       "name": "Andrew Knoll",
       "isHost": false,
@@ -9039,6 +9169,15 @@
       "episodeCount": 1,
       "podcasts": [
         "tim-ferriss"
+      ]
+    },
+    {
+      "id": "andrey-fradkin",
+      "name": "Andrey Fradkin",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
       ]
     },
     {
@@ -9510,15 +9649,6 @@
       ]
     },
     {
-      "id": "arjun-khemani",
-      "name": "Arjun Khemani",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "network-state"
-      ]
-    },
-    {
       "id": "arlindo-oliveira",
       "name": "Arlindo Oliveira",
       "isHost": false,
@@ -9642,6 +9772,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "ashley-st-clair",
+      "name": "Ashley St. Clair",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -12066,6 +12205,15 @@
       ]
     },
     {
+      "id": "charlie-jungheim",
+      "name": "Charlie Jungheim",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "charlie-kirk",
       "name": "Charlie Kirk",
       "isHost": false,
@@ -12387,6 +12535,15 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "chris-turner",
+      "name": "Chris Turner",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -13992,6 +14149,15 @@
       ]
     },
     {
+      "id": "danny-miranda",
+      "name": "Danny Miranda",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "daphne-koller",
       "name": "Daphne Koller",
       "isHost": false,
@@ -14541,6 +14707,15 @@
       ]
     },
     {
+      "id": "david-perell",
+      "name": "David Perell",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "david-poeppel",
       "name": "David Poeppel",
       "isHost": false,
@@ -14973,6 +15148,15 @@
       ]
     },
     {
+      "id": "dev-ojha",
+      "name": "Dev Ojha",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "devon-larratt",
       "name": "Devon Larratt",
       "isHost": false,
@@ -15195,6 +15379,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "don-watkins",
+      "name": "Don Watkins",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -16296,6 +16489,15 @@
       ]
     },
     {
+      "id": "ethan-thornton",
+      "name": "Ethan Thornton",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "eugenia-kuyda",
       "name": "Eugenia Kuyda",
       "isHost": false,
@@ -16473,6 +16675,15 @@
       "episodeCount": 1,
       "podcasts": [
         "tim-ferriss"
+      ]
+    },
+    {
+      "id": "farbood-nivi",
+      "name": "Farbood Nivi",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -17634,15 +17845,6 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
-      ]
-    },
-    {
-      "id": "graham-alabaster",
-      "name": "Graham Alabaster",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "wtf4cities"
       ]
     },
     {
@@ -19131,6 +19333,15 @@
       ]
     },
     {
+      "id": "jack-grigg",
+      "name": "Jack Grigg",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "jack-parker-holder",
       "name": "Jack Parker Holder",
       "isHost": false,
@@ -19446,6 +19657,15 @@
       ]
     },
     {
+      "id": "james-pierce",
+      "name": "James Pierce",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "james-robert-brown",
       "name": "James Robert Brown",
       "isHost": false,
@@ -19725,6 +19945,15 @@
       ]
     },
     {
+      "id": "jay-topp",
+      "name": "Jay Topp",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "jayashri-kulkarni",
       "name": "Jayashri Kulkarni",
       "isHost": false,
@@ -19968,15 +20197,6 @@
       ]
     },
     {
-      "id": "jennifer-bailey",
-      "name": "Jennifer Bailey",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "a16z"
-      ]
-    },
-    {
       "id": "jennifer-church",
       "name": "Jennifer Church",
       "isHost": false,
@@ -20100,6 +20320,15 @@
       "episodeCount": 1,
       "podcasts": [
         "existential-hope"
+      ]
+    },
+    {
+      "id": "jeremy-shearmur",
+      "name": "Jeremy Shearmur",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -20292,15 +20521,6 @@
       ]
     },
     {
-      "id": "jim-o-shaughnessy",
-      "name": "Jim O'Shaughnessy",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "existential-hope"
-      ]
-    },
-    {
       "id": "jimmy-chin",
       "name": "Jimmy Chin",
       "isHost": false,
@@ -20348,6 +20568,15 @@
     {
       "id": "joanna-malinowska",
       "name": "Joanna Malinowska",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
+      ]
+    },
+    {
+      "id": "joanna-moncrieff",
+      "name": "Joanna Moncrieff",
       "isHost": false,
       "episodeCount": 1,
       "podcasts": [
@@ -20460,6 +20689,15 @@
       "episodeCount": 1,
       "podcasts": [
         "mindscape"
+      ]
+    },
+    {
+      "id": "johan-norberg",
+      "name": "Johan Norberg",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -21219,6 +21457,15 @@
       ]
     },
     {
+      "id": "josh-swihart",
+      "name": "Josh Swihart",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "josh-tan",
       "name": "Josh Tan",
       "isHost": false,
@@ -21801,6 +22048,15 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "kathleen-fisher",
+      "name": "Kathleen Fisher",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "foresight"
       ]
     },
     {
@@ -23523,6 +23779,15 @@
       ]
     },
     {
+      "id": "lulie-tanett",
+      "name": "Lulie Tanett",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "lu-s-ricardo",
       "name": "Luís Ricardo",
       "isHost": false,
@@ -24351,6 +24616,15 @@
       ]
     },
     {
+      "id": "martha-sharpe",
+      "name": "Martha Sharpe",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "martie-haselton",
       "name": "Martie Haselton",
       "isHost": false,
@@ -24783,6 +25057,15 @@
       ]
     },
     {
+      "id": "matthew-lysiak",
+      "name": "Matthew Lysiak",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "matthew-mccartney",
       "name": "Matthew McCartney",
       "isHost": false,
@@ -24897,15 +25180,6 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
-      ]
-    },
-    {
-      "id": "max-more",
-      "name": "Max More",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "foresight"
       ]
     },
     {
@@ -25278,6 +25552,15 @@
       ]
     },
     {
+      "id": "michael-lombardo",
+      "name": "Michael Lombardo",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
+      ]
+    },
+    {
       "id": "michael-lynch",
       "name": "Michael Lynch",
       "isHost": false,
@@ -25383,6 +25666,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "michael-strong",
+      "name": "Michael Strong",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -25845,6 +26137,15 @@
       ]
     },
     {
+      "id": "moxie-marlinspike",
+      "name": "Moxie Marlinspike",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "cwt"
+      ]
+    },
+    {
       "id": "mr-popper-s-problems",
       "name": "Mr. Popper's Problems",
       "isHost": false,
@@ -25971,6 +26272,15 @@
       ]
     },
     {
+      "id": "nat-eliason",
+      "name": "Nat Eliason",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "nat-friedman",
       "name": "Nat Friedman",
       "isHost": false,
@@ -26022,6 +26332,15 @@
       "episodeCount": 1,
       "podcasts": [
         "wtf4cities"
+      ]
+    },
+    {
+      "id": "nate-wilcox",
+      "name": "Nate Wilcox",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -26493,6 +26812,15 @@
       ]
     },
     {
+      "id": "nicole-behnam",
+      "name": "Nicole Behnam",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "nicole-creanza",
       "name": "Nicole Creanza",
       "isHost": false,
@@ -26580,15 +26908,6 @@
       "episodeCount": 1,
       "podcasts": [
         "toe"
-      ]
-    },
-    {
-      "id": "niklas-anzinger",
-      "name": "Niklas Anzinger",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "wtf4cities"
       ]
     },
     {
@@ -27663,6 +27982,15 @@
       ]
     },
     {
+      "id": "per-bylund",
+      "name": "Per Bylund",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "perfect-abs",
       "name": "Perfect Abs",
       "isHost": false,
@@ -27723,6 +28051,15 @@
       "episodeCount": 1,
       "podcasts": [
         "mlst"
+      ]
+    },
+    {
+      "id": "peter-boghossian",
+      "name": "Peter Boghossian",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
       ]
     },
     {
@@ -29238,6 +29575,15 @@
       ]
     },
     {
+      "id": "riva-tez",
+      "name": "Riva Tez",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "rob-dunn",
       "name": "Rob Dunn",
       "isHost": false,
@@ -30291,6 +30637,15 @@
       ]
     },
     {
+      "id": "samuel-kuypers",
+      "name": "Samuel Kuypers",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "samuel-veissi-re",
       "name": "Samuel Veissière",
       "isHost": false,
@@ -30396,15 +30751,6 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
-      ]
-    },
-    {
-      "id": "sarah-fitz-claridge",
-      "name": "Sarah Fitz-Claridge",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "dwarkesh"
       ]
     },
     {
@@ -30891,6 +31237,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "sergiu-pasca",
+      "name": "Sergiu Pasca",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "mindscape"
       ]
     },
     {
@@ -33108,15 +33463,6 @@
       ]
     },
     {
-      "id": "tom-hyde",
-      "name": "Tom Hyde",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "conjecture"
-      ]
-    },
-    {
       "id": "tom-mcgrath",
       "name": "Tom McGrath",
       "isHost": false,
@@ -34692,6 +35038,15 @@
       ]
     },
     {
+      "id": "zooko-wilcox",
+      "name": "Zooko Wilcox",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "arjun-khemani"
+      ]
+    },
+    {
       "id": "zubin-damania",
       "name": "Zubin Damania",
       "isHost": false,
@@ -34831,6 +35186,61 @@
       ]
     },
     {
+      "source": "henry-shukman",
+      "target": "tim-ferriss",
+      "value": 10,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "url": "gid://art19-episode-locator/V0/vSv5ZftFagD3o6jviBvlAipafMzth0lBe1skgFHDA9I"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#850: The Peace That's Always Within You — Guided Meditation by Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/mycrunBWa-qYaqQKNm9kUEU-PowVBngVZT_TcSpmaek"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#848: From Stress to Stillness — Guided Meditation with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/gAlMdrBM4SlW-OyEeuYt5zCRjdeCN0l6ef8XWzbG1pM"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#846: Permission to Do Nothing — Guided Meditation with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/wRrteB2mhCuPROpGUK_2aYnpqBO3Ru5lTL358rLEuXU"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#844: Be Still — Guided Meditation with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/WucgN6VdFwn-IvkQWe5Rs7PQTEBAAO7qk9ZXgx3FFWE"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#793: How to Calm Your Inner Storm — A Guided Meditation to Tame Restlessness with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/i25ZTMplPM7tue3HzxzThwtBtNVsqRmqo5g60SmK1u0"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#791: How to Feel at Peace Amidst High Stress — Guided Meditation with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/4wSOFNrcERvBJQ84EhD6DJnw8bHbe6BtTSVWiudrHeQ"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#789: Ease Into Stillness — Guided Meditation with Zen Master Henry Shukman",
+          "url": "gid://art19-episode-locator/V0/X8Dc4AxmdqJywsUJgwvjQXqlM1WBNEBD5Nfc4GaGnm0"
+        }
+      ]
+    },
+    {
       "source": "curt-jaimungal",
       "target": "michael-levin",
       "value": 9,
@@ -34882,61 +35292,6 @@
           "podcastId": "toe",
           "title": "Michael Levin, Karl Friston, Chris Fields: The Meta-Hard Problem",
           "url": "https://youtube.com/TheoriesOfEverything"
-        }
-      ]
-    },
-    {
-      "source": "henry-shukman",
-      "target": "tim-ferriss",
-      "value": 9,
-      "episodes": [
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#850: The Peace That's Always Within You — Guided Meditation by Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/mycrunBWa-qYaqQKNm9kUEU-PowVBngVZT_TcSpmaek"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#848: From Stress to Stillness — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/gAlMdrBM4SlW-OyEeuYt5zCRjdeCN0l6ef8XWzbG1pM"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#846: Permission to Do Nothing — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/wRrteB2mhCuPROpGUK_2aYnpqBO3Ru5lTL358rLEuXU"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#844: Be Still — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/WucgN6VdFwn-IvkQWe5Rs7PQTEBAAO7qk9ZXgx3FFWE"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#793: How to Calm Your Inner Storm — A Guided Meditation to Tame Restlessness with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/i25ZTMplPM7tue3HzxzThwtBtNVsqRmqo5g60SmK1u0"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#791: How to Feel at Peace Amidst High Stress — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/4wSOFNrcERvBJQ84EhD6DJnw8bHbe6BtTSVWiudrHeQ"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#789: Ease Into Stillness — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/X8Dc4AxmdqJywsUJgwvjQXqlM1WBNEBD5Nfc4GaGnm0"
-        },
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#787: How to Be in The Present Moment — Guided Meditation with Zen Master Henry Shukman",
-          "url": "gid://art19-episode-locator/V0/83BhOOj_EXHKgsr5u0kZ9THx5VVrN5LWVC3U5JYRwcM"
         }
       ]
     },
@@ -35670,6 +36025,49 @@
       ]
     },
     {
+      "source": "curt-jaimungal",
+      "target": "tim-maudlin",
+      "value": 6,
+      "episodes": [
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin: Quantum Theory May Bring Back Newton’s Absolute Time",
+          "url": "51e5ee96-eb9b-11f1-bb0d-efe6ec63cc82"
+        },
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin: Quantum Nonlocality Explained FROM SCRATCH",
+          "url": "10601296-a19d-11f1-a6af-df460f6f98ba"
+        },
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin: Quantum Mechanics Explained FROM SCRATCH",
+          "url": "a7250b86-87bd-11f1-bc8d-03cb3ec6a9c8"
+        },
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin and Bernardo Kastrup Debate Quantum Realism",
+          "url": "https://youtube.com/TheoriesOfEverything"
+        },
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin and Tim Palmer: Superdeterminism vs. Bell's Theorem",
+          "url": "https://youtube.com/TheoriesOfEverything"
+        },
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Tim Maudlin: Why Bell’s Theorem Changes Everything",
+          "url": "https://youtube.com/TheoriesOfEverything"
+        }
+      ]
+    },
+    {
       "source": "deep-learning",
       "target": "lex-fridman",
       "value": 6,
@@ -36187,43 +36585,6 @@
       ]
     },
     {
-      "source": "curt-jaimungal",
-      "target": "tim-maudlin",
-      "value": 5,
-      "episodes": [
-        {
-          "podcast": "Theories of Everything",
-          "podcastId": "toe",
-          "title": "Tim Maudlin: Quantum Nonlocality Explained FROM SCRATCH",
-          "url": "10601296-a19d-11f1-a6af-df460f6f98ba"
-        },
-        {
-          "podcast": "Theories of Everything",
-          "podcastId": "toe",
-          "title": "Tim Maudlin: Quantum Mechanics Explained FROM SCRATCH",
-          "url": "a7250b86-87bd-11f1-bc8d-03cb3ec6a9c8"
-        },
-        {
-          "podcast": "Theories of Everything",
-          "podcastId": "toe",
-          "title": "Tim Maudlin and Bernardo Kastrup Debate Quantum Realism",
-          "url": "https://youtube.com/TheoriesOfEverything"
-        },
-        {
-          "podcast": "Theories of Everything",
-          "podcastId": "toe",
-          "title": "Tim Maudlin and Tim Palmer: Superdeterminism vs. Bell's Theorem",
-          "url": "https://youtube.com/TheoriesOfEverything"
-        },
-        {
-          "podcast": "Theories of Everything",
-          "podcastId": "toe",
-          "title": "Tim Maudlin: Why Bell’s Theorem Changes Everything",
-          "url": "https://youtube.com/TheoriesOfEverything"
-        }
-      ]
-    },
-    {
       "source": "gary-marcus",
       "target": "tim-scarfe",
       "value": 5,
@@ -36516,6 +36877,43 @@
           "podcastId": "tim-ferriss",
           "title": "#95: Lessons Learned from Jeff Bezos, Reid Hoffman, and More",
           "url": "44938ae00ad1885e8d4a8bc22d4de12a"
+        }
+      ]
+    },
+    {
+      "source": "ricardo-lopes",
+      "target": "richard-wolff",
+      "value": 5,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1336 Richard Wolff - Question Everything: Professor Richard Wolff on Becoming an American Marxist",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1336-Richard-Wolff---Question-Everything-Professor-Richard-Wolff-on-Becoming-an-American-Marxist-e3sb8vu"
+        },
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1221 Richard Wolff: Marxism, Dialectical Materialism, and Science",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1221-Richard-Wolff-Marxism--Dialectical-Materialism--and-Science-e3fjprv"
+        },
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1153 Richard Wolff: Economic Inequality and Why We Need to Tax the Rich",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1153-Richard-Wolff-Economic-Inequality-and-Why-We-Need-to-Tax-the-Rich-e38ad52"
+        },
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1081 Richard Wolff: Trump's Tariffs, Elon Musk, and the BRICS",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1081-Richard-Wolff-Trumps-Tariffs--Elon-Musk--and-the-BRICS-e3141ap"
+        },
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1021 Richard Wolff: Socialism, Marxism, and Trump's Second Term",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1021-Richard-Wolff-Socialism--Marxism--and-Trumps-Second-Term-e2qkv7n"
         }
       ]
     },
@@ -37525,37 +37923,6 @@
     },
     {
       "source": "ricardo-lopes",
-      "target": "richard-wolff",
-      "value": 4,
-      "episodes": [
-        {
-          "podcast": "The Dissenter",
-          "podcastId": "dissenter",
-          "title": "#1221 Richard Wolff: Marxism, Dialectical Materialism, and Science",
-          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1221-Richard-Wolff-Marxism--Dialectical-Materialism--and-Science-e3fjprv"
-        },
-        {
-          "podcast": "The Dissenter",
-          "podcastId": "dissenter",
-          "title": "#1153 Richard Wolff: Economic Inequality and Why We Need to Tax the Rich",
-          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1153-Richard-Wolff-Economic-Inequality-and-Why-We-Need-to-Tax-the-Rich-e38ad52"
-        },
-        {
-          "podcast": "The Dissenter",
-          "podcastId": "dissenter",
-          "title": "#1081 Richard Wolff: Trump's Tariffs, Elon Musk, and the BRICS",
-          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1081-Richard-Wolff-Trumps-Tariffs--Elon-Musk--and-the-BRICS-e3141ap"
-        },
-        {
-          "podcast": "The Dissenter",
-          "podcastId": "dissenter",
-          "title": "#1021 Richard Wolff: Socialism, Marxism, and Trump's Second Term",
-          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1021-Richard-Wolff-Socialism--Marxism--and-Trumps-Second-Term-e2qkv7n"
-        }
-      ]
-    },
-    {
-      "source": "ricardo-lopes",
       "target": "todd-shackelford",
       "value": 4,
       "episodes": [
@@ -38069,6 +38436,31 @@
           "podcastId": "tokcast",
           "title": "Ep 257: Reaction to Michael Levin, Part 1: Categories and Continuums.",
           "url": "https://brettroberthall.podbean.com/e/ep-257-reaction-to-michael-levin-part-1-categories-and-continuums/"
+        }
+      ]
+    },
+    {
+      "source": "brett-hall",
+      "target": "sam-harris",
+      "value": 3,
+      "episodes": [
+        {
+          "podcast": "ToKCast",
+          "podcastId": "tokcast",
+          "title": "Ep 274: Reaction to Sam Harris on Triggernometry. - and his AI Apocalypse.",
+          "url": "https://brettroberthall.podbean.com/e/ep-274-reaction-to-sam-harris-on-triggernometry-and-his-ai-apocalypse/"
+        },
+        {
+          "podcast": "ToKCast",
+          "podcastId": "tokcast",
+          "title": "Ep 267: The Orthogonality Thesis is Moral Relativism. (Response to Sam Harris on AI).",
+          "url": "https://brettroberthall.podbean.com/e/ep-267-the-orthogonality-thesis-is-moral-relativism-response-to-sam-harris-on-ai/"
+        },
+        {
+          "podcast": "ToKCast",
+          "podcastId": "tokcast",
+          "title": "Ep 96: Computational Universality: Yaron Brook vs Sam Harris response",
+          "url": "https://brettroberthall.podbean.com/e/ep-96-computational-universality-yaron-brook-vs-sam-harris-response/"
         }
       ]
     },
@@ -38769,6 +39161,31 @@
           "podcastId": "wtf4cities",
           "title": "Cities Growing Faster Than Exponential | Geoffrey West",
           "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Cities-Growing-Faster-Than-Exponential--Geoffrey-West-e3p5p8e"
+        }
+      ]
+    },
+    {
+      "source": "fanni-melles",
+      "target": "graham-alabaster",
+      "value": 3,
+      "episodes": [
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Healthy cities need integrated planning - Graham Alabaster (484)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Healthy-cities-need-integrated-planning---Graham-Alabaster-484-e3sln0v"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Planners are responsible for our health - Graham Alabaster (484)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Planners-are-responsible-for-our-health---Graham-Alabaster-484-e3sln5c"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Services cost 200 times more in rural areas - Graham Alabaster (484)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Services-cost-200-times-more-in-rural-areas---Graham-Alabaster-484-e3sln4g"
         }
       ]
     },
@@ -40243,7 +40660,7 @@
         {
           "podcast": "Dwarkesh Podcast",
           "podcastId": "dwarkesh",
-          "title": "Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird – Ada Palmer",
+          "title": "Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird",
           "url": "https://www.dwarkesh.com/p/ada-palmer"
         }
       ]
@@ -41370,6 +41787,101 @@
       ]
     },
     {
+      "source": "arjun-khemani",
+      "target": "brett-hall",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#15 – Naval Ravikant and Brett Hall: Knowledge, Constraints, and Truth-Seeking Mechanisms",
+          "url": "https://www.arjunkhemani.com/p/15-naval-ravikant-and-brett-hall"
+        },
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#1 – Brett Hall: Knowledge, Evolutionary Psychology and Free Will",
+          "url": "https://www.arjunkhemani.com/p/1-brett-hall-knowledge-evolutionary-a4c"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "david-d-friedman",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "David D. Friedman: Death, Taxes, and Other Solvable Problems",
+          "url": "https://www.arjunkhemani.com/p/david-d-friedman-death-taxes-and"
+        },
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#21 – David D. Friedman: The Machinery of Freedom, Education, and India",
+          "url": "https://www.arjunkhemani.com/p/21-david-d-friedman-the-machinery"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "david-deutsch",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "David Deutsch: The Era of Man, Popper, and Western Civilization",
+          "url": "https://www.arjunkhemani.com/p/david-deutsch-the-era-of-man-popper"
+        },
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#25 – David Deutsch: Free-Will, Taking Children Seriously, and Anarcho-Capitalism",
+          "url": "https://www.arjunkhemani.com/p/25-david-deutsch-free-will-taking"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "naval-ravikant",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Naval Ravikant: The Beginning of Infinity",
+          "url": "https://www.arjunkhemani.com/p/naval-ravikant-the-beginning-of-infinity"
+        },
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#15 – Naval Ravikant and Brett Hall: Knowledge, Constraints, and Truth-Seeking Mechanisms",
+          "url": "https://www.arjunkhemani.com/p/15-naval-ravikant-and-brett-hall"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "sean-bowe",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Dev Ojha: Architecture of Freedom",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-dev-ojha-architecture"
+        },
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Jack Grigg: Encrypted Money at Planetary Scale",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-jack-grigg-encrypted"
+        }
+      ]
+    },
+    {
       "source": "arvid-gren",
       "target": "ricardo-lopes",
       "value": 2,
@@ -41784,25 +42296,6 @@
           "podcastId": "tokcast",
           "title": "Ep: 217 Peter Boghossian Response Part 1",
           "url": "https://brettroberthall.podbean.com/e/ep-217-peter-boghossian-response-part-1/"
-        }
-      ]
-    },
-    {
-      "source": "brett-hall",
-      "target": "sam-harris",
-      "value": 2,
-      "episodes": [
-        {
-          "podcast": "ToKCast",
-          "podcastId": "tokcast",
-          "title": "Ep 267: The Orthogonality Thesis is Moral Relativism. (Response to Sam Harris on AI).",
-          "url": "https://brettroberthall.podbean.com/e/ep-267-the-orthogonality-thesis-is-moral-relativism-response-to-sam-harris-on-ai/"
-        },
-        {
-          "podcast": "ToKCast",
-          "podcastId": "tokcast",
-          "title": "Ep 96: Computational Universality: Yaron Brook vs Sam Harris response",
-          "url": "https://brettroberthall.podbean.com/e/ep-96-computational-universality-yaron-brook-vs-sam-harris-response/"
         }
       ]
     },
@@ -47639,6 +48132,19 @@
       ]
     },
     {
+      "source": "aastha-jain",
+      "target": "arjun-khemani",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#3 – Aastha Jain: Should We Live Forever?",
+          "url": "https://www.arjunkhemani.com/p/3-aastha-jain-should-we-live-forever"
+        }
+      ]
+    },
+    {
       "source": "abbas-amanat",
       "target": "lex-fridman",
       "value": 1,
@@ -51423,6 +51929,19 @@
     },
     {
       "source": "allison-duettmann",
+      "target": "kathleen-fisher",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Bringing Breakthroughs From The Bench To The World | Kathleen Fisher",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/bringing-breakthroughs-from-the-bench-to-the-world-kathleen"
+        }
+      ]
+    },
+    {
+      "source": "allison-duettmann",
       "target": "ken-liu",
       "value": 1,
       "episodes": [
@@ -53697,6 +54216,19 @@
       ]
     },
     {
+      "source": "andrew-kirby",
+      "target": "arjun-khemani",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#10 – Andrew Kirby: Hitting Financial Freedom At Age 22, Solving Problems and Happiness",
+          "url": "https://www.arjunkhemani.com/p/10-andrew-kirby-hitting-financial"
+        }
+      ]
+    },
+    {
       "source": "andrew-knoll",
       "target": "ricardo-lopes",
       "value": 1,
@@ -55037,6 +55569,32 @@
     },
     {
       "source": "arjun-khemani",
+      "target": "ashley-st-clair",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#29 – Ashley St. Clair: Immigration Crisis, Free Speech, and Birth Control",
+          "url": "https://www.arjunkhemani.com/p/29-ashley-st-clair-immigration-crisis"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "aubrey-de-grey",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Aubrey de Grey: Longevity Escape Velocity, SENS & the End of Aging",
+          "url": "https://www.arjunkhemani.com/p/aubrey-de-grey-longevity-escape-velocity"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
       "target": "balaji-srinivasan",
       "value": 1,
       "episodes": [
@@ -55045,6 +55603,513 @@
           "podcastId": "network-state",
           "title": "#36 - Arjun Khemani",
           "url": "https://podcasters.spotify.com/pod/show/thenetworkstate/episodes/36---Arjun-Khemani-e3f8vb4"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "charlie-jungheim",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#8 – Charlie Jungheim: From Meditation to Mars",
+          "url": "https://www.arjunkhemani.com/p/8-charlie-jungheim-from-meditation"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "chiara-marletto",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#9 – Chiara Marletto: Knowledge, Constraints and Good Explanations",
+          "url": "https://www.arjunkhemani.com/p/9-chiara-marletto-knowledge-constraints"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "chris-turner",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#5 – Chris Turner: Changing The Education System",
+          "url": "https://www.arjunkhemani.com/p/5-chris-turner-changing-the-education"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "danny-miranda",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#13 – Danny Miranda: Creating Podcasts and The Future",
+          "url": "https://www.arjunkhemani.com/p/13-danny-miranda-creating-podcasts"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "david-perell",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#11 – David Perell: Writing and Education",
+          "url": "https://www.arjunkhemani.com/p/11-david-perell-writing-and-education"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "dev-ojha",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Dev Ojha: Architecture of Freedom",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-dev-ojha-architecture"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "don-watkins",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "14 – Don Watkins: Virtue of Selfishness, Ayn Rand, Epistemology and Wealth",
+          "url": "https://www.arjunkhemani.com/p/14-don-watkins-virtue-of-selfishness"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "ethan-thornton",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Ethan Thornton: The Future of Warfare",
+          "url": "https://www.arjunkhemani.com/p/ethan-thornton-the-future-of-warfare"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "farbood-nivi",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#27 – Farbood Nivi: Follistatin Gene Therapy, E/Acc, and Following Your Heart",
+          "url": "https://www.arjunkhemani.com/p/27-farbood-nivi-follistatin-gene"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "jack-grigg",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Jack Grigg: Encrypted Money at Planetary Scale",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-jack-grigg-encrypted"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "james-pierce",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#12 – James Pierce: Perspective, Prescriptions, and Sincerity",
+          "url": "https://www.arjunkhemani.com/p/12-james-pierce-perspective-prescriptions"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "jason-crawford",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#6 – Jason Crawford: Does Progress Make Us Any Happier?",
+          "url": "https://www.arjunkhemani.com/p/6-jason-crawford-does-progress-make"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "jay-topp",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#4 – Jay Topp: Dropping Out, Being a Digital Nomad and the Arctic Circle",
+          "url": "https://www.arjunkhemani.com/p/4-jay-topp-dropping-out-being-a-digital"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "jeremy-shearmur",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#26 – Jeremy Shearmur: Epistemology, Austrian economics, and The Life of Karl Popper",
+          "url": "https://www.arjunkhemani.com/p/26-jeremy-shearmur-epistemology-austrian"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "jim-o-shaughnessy",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#20 – Jim O'Shaughnessy: AI, Education, Media, and Living Forever",
+          "url": "https://www.arjunkhemani.com/p/20-jim-oshaughnessy-ai-education"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "johan-norberg",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#33 – Johan Norberg: Capitalism, Degrowth, and Elon Musk",
+          "url": "https://www.arjunkhemani.com/p/33-johan-norberg-capitalism-degrowth"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "josh-swihart",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Zooko Wilcox and Josh Swihart: Unstoppable Private Money",
+          "url": "https://www.arjunkhemani.com/p/zooko-wilcox-and-josh-swihart-unstoppable"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "julian-barbour",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#35 – Julian Barbour and Samuel Kuypers: The Nature of Time",
+          "url": "https://www.arjunkhemani.com/p/35-julian-barbour-and-samuel-kuypers"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "karl-pfleger",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Karl Pfleger: The Road to Solving Aging",
+          "url": "https://www.arjunkhemani.com/p/karl-pfleger-the-road-to-solving"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "logan-chipkin",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#19 – Logan Chipkin: Understanding Economics",
+          "url": "https://www.arjunkhemani.com/p/19-logan-chipkin-understanding-economics"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "lulie-tanett",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#17 – Lulie Tanett: Epistemology in the Social Sciences, Mindfulness and Taking Children Seriously",
+          "url": "https://www.arjunkhemani.com/p/17-lulie-tanett-epistemology-in-the"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "martha-sharpe",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#16 – Nat and Martha Sharpe: Alternative-Education, Making Movies and Doing Stuff",
+          "url": "https://www.arjunkhemani.com/p/16-nat-and-martha-sharpe-alternative"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "matthew-lysiak",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#28 – Matthew Lysiak: Fiat Food, Bitcoin, and Fake Science",
+          "url": "https://www.arjunkhemani.com/p/28-matthew-lysiak-fiat-food-bitcoin"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "max-more",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#24 – Max More: Cryonics, Transhumanism, and The Morality of Progress",
+          "url": "https://www.arjunkhemani.com/p/24-max-more-cryonics-transhumanism"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "michael-levin",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Michael Levin: Bioelectricity, Aging, and the Future of Medicine",
+          "url": "https://www.arjunkhemani.com/p/michael-levin-bioelectricity-aging"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "michael-strong",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#7 – Michael Strong: Deschooling Society and The Future of Education",
+          "url": "https://www.arjunkhemani.com/p/7-michael-strong-deschooling-society"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "nat-eliason",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#34 – Nat Eliason: Crypto Confidential, Writing, and The Future of Work",
+          "url": "https://www.arjunkhemani.com/p/34-nat-eliason-crypto-confidential"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "nate-wilcox",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Zooko, Nate Wilcox, and Sean Bowe: Zcash",
+          "url": "https://www.arjunkhemani.com/p/zooko-nate-wilcox-and-sean-bowe-zcash"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "nicole-behnam",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#31 – Nicole Behnam: Leveraging Social Media, Building Cults, and Parenting",
+          "url": "https://www.arjunkhemani.com/p/31-nicole-behnam-leveraging-social"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "niklas-anzinger",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#30 – Niklas Anzinger: Longevity, Crypto, and Network States",
+          "url": "https://www.arjunkhemani.com/p/30-niklas-anzinger-longevity-crypto"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "per-bylund",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#22 – Per Bylund: Economic Illiteracy, Entrepreneurship, and The Primacy of Theory",
+          "url": "https://www.arjunkhemani.com/p/22-per-bylund-economic-illiteracy"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "peter-boghossian",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Peter Boghossian: Moral Relativism and The Future of The West",
+          "url": "https://www.arjunkhemani.com/p/peter-boghossian-moral-relativism"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "riva-tez",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#32 – Riva Tez: Anarchy, Beauty, and Longevity",
+          "url": "https://www.arjunkhemani.com/p/32-riva-tez-anarchy-beauty-and-longevity"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "samo-burja",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Samo Burja: Building an Immortal Society",
+          "url": "https://www.arjunkhemani.com/p/samo-burja-building-an-immortal-society"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "samuel-kuypers",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#35 – Julian Barbour and Samuel Kuypers: The Nature of Time",
+          "url": "https://www.arjunkhemani.com/p/35-julian-barbour-and-samuel-kuypers"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "sarah-fitz-claridge",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#2 – Sarah Fitz-Claridge: Taking Children Seriously, Fallibilism and the Growth of Knowledge",
+          "url": "https://www.arjunkhemani.com/p/2-sarah-fitz-claridge-taking-children-71c"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "tom-hyde",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#23 – Tom Hyde: Population, Immortality, Anarchism, and Gender",
+          "url": "https://www.arjunkhemani.com/p/23-tom-hyde-population-immortality"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "yaron-brook",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#18 – Yaron Brook: Humans, Inequality and AI",
+          "url": "https://www.arjunkhemani.com/p/18-yaron-brook-humans-inequality"
+        }
+      ]
+    },
+    {
+      "source": "arjun-khemani",
+      "target": "zooko-wilcox",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Zooko Wilcox and Josh Swihart: Unstoppable Private Money",
+          "url": "https://www.arjunkhemani.com/p/zooko-wilcox-and-josh-swihart-unstoppable"
         }
       ]
     },
@@ -58321,6 +59386,19 @@
           "podcastId": "tokcast",
           "title": "Ep 19: Mr. Popper's Problems",
           "url": "https://brettroberthall.podbean.com/e/ep-19-mr-poppers-problems/"
+        }
+      ]
+    },
+    {
+      "source": "brett-hall",
+      "target": "naval-ravikant",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#15 – Naval Ravikant and Brett Hall: Knowledge, Constraints, and Truth-Seeking Mechanisms",
+          "url": "https://www.arjunkhemani.com/p/15-naval-ravikant-and-brett-hall"
         }
       ]
     },
@@ -65814,6 +66892,19 @@
     },
     {
       "source": "daniel-kokotajlo",
+      "target": "dwarkesh-patel",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Dwarkesh Podcast",
+          "podcastId": "dwarkesh",
+          "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+          "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+        }
+      ]
+    },
+    {
+      "source": "daniel-kokotajlo",
       "target": "gary-marcus",
       "value": 1,
       "episodes": [
@@ -67993,6 +69084,19 @@
           "podcastId": "tim-ferriss",
           "title": "#553: Jessica Lahey on Parenting, Desirable Difficulties, The Gift of Failure, Self-Efficacy, and The Addiction Inoculation",
           "url": "gid://art19-episode-locator/V0/qH4MWevOwu4VRO02jcF-aM8nYiNXv8CxrAQgVtofvEg"
+        }
+      ]
+    },
+    {
+      "source": "dev-ojha",
+      "target": "sean-bowe",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Dev Ojha: Architecture of Freedom",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-dev-ojha-architecture"
         }
       ]
     },
@@ -71555,19 +72659,6 @@
           "podcastId": "wtf4cities",
           "title": "320I_Glenn Drew, CEO of SQUIZZ.COM, TOTECS and Connected Built",
           "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/320I_Glenn-Drew--CEO-of-SQUIZZ-COM--TOTECS-and-Connected-Built-e2vun0l"
-        }
-      ]
-    },
-    {
-      "source": "fanni-melles",
-      "target": "graham-alabaster",
-      "value": 1,
-      "episodes": [
-        {
-          "podcast": "WTF4Cities",
-          "podcastId": "wtf4cities",
-          "title": "Services cost 200 times more in rural areas - Graham Alabaster (484)",
-          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Services-cost-200-times-more-in-rural-areas---Graham-Alabaster-484-e3sln4g"
         }
       ]
     },
@@ -77305,6 +78396,19 @@
       ]
     },
     {
+      "source": "jack-grigg",
+      "target": "sean-bowe",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Sean Bowe and Jack Grigg: Encrypted Money at Planetary Scale",
+          "url": "https://www.arjunkhemani.com/p/sean-bowe-and-jack-grigg-encrypted"
+        }
+      ]
+    },
+    {
       "source": "jack-parker-holder",
       "target": "tim-scarfe",
       "value": 1,
@@ -79281,6 +80385,19 @@
       ]
     },
     {
+      "source": "joanna-moncrieff",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1338 Joanna Moncrieff - Chemically Imbalanced: The Making and Unmaking of the Serotonin Myth",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1338-Joanna-Moncrieff---Chemically-Imbalanced-The-Making-and-Unmaking-of-the-Serotonin-Myth-e3shut6"
+        }
+      ]
+    },
+    {
       "source": "joanna-schug",
       "target": "ricardo-lopes",
       "value": 1,
@@ -80672,6 +81789,19 @@
       ]
     },
     {
+      "source": "josh-swihart",
+      "target": "zooko-wilcox",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "Zooko Wilcox and Josh Swihart: Unstoppable Private Money",
+          "url": "https://www.arjunkhemani.com/p/zooko-wilcox-and-josh-swihart-unstoppable"
+        }
+      ]
+    },
+    {
       "source": "josh-tan",
       "target": "kate-sills",
       "value": 1,
@@ -80941,6 +82071,19 @@
           "podcastId": "conjecture",
           "title": "Gravity Without Absolutes, by Julian Barbour",
           "url": "https://conjectureinstitute.podbean.com/e/gravity-without-absolutes-by-julian-barbour/"
+        }
+      ]
+    },
+    {
+      "source": "julian-barbour",
+      "target": "samuel-kuypers",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Arjun Khemani Podcast",
+          "podcastId": "arjun-khemani",
+          "title": "#35 – Julian Barbour and Samuel Kuypers: The Nature of Time",
+          "url": "https://www.arjunkhemani.com/p/35-julian-barbour-and-samuel-kuypers"
         }
       ]
     },
@@ -88173,6 +89316,19 @@
       ]
     },
     {
+      "source": "michael-lombardo",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1337 Michael Lombardo: The Evolution of Sports and Throwing",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1337-Michael-Lombardo-The-Evolution-of-Sports-and-Throwing-e3nu1lq"
+        }
+      ]
+    },
+    {
       "source": "michael-malice",
       "target": "yaron-brook",
       "value": 1,
@@ -88936,6 +90092,19 @@
           "podcastId": "tim-ferriss",
           "title": "#816: Nsima Inyang, Mutant and Movement Coach — True Athleticism at Any Age, Microdosing Movement, “Rope Flow” as a Key Unlock, Why Sleds and Sandbags Matter, and Much More",
           "url": "gid://art19-episode-locator/V0/5ZAxfFHi4tnvRa3iPrBJnhf7dt6Ud3rhgnSdF2cYNPo"
+        }
+      ]
+    },
+    {
+      "source": "moxie-marlinspike",
+      "target": "tyler-cowen",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Conversations with Tyler",
+          "podcastId": "cwt",
+          "title": "Moxie Marlinspike on Cryptography, Privacy, and Mass Surveillance",
+          "url": "https://cowenconvos.libsyn.com/moxie-marlinspike-on-cryptography-privacy-and-mass-surveillance"
         }
       ]
     },
@@ -96515,6 +97684,19 @@
           "podcastId": "mindscape",
           "title": "117 | Sean B. Carroll on Randomness and the Course of Evolution",
           "url": "https://1d1ac211-8392-45fe-82db-99fa7f77076e.libsyn.com/117-sean-b-carroll-on-randomness-and-the-course-of-evolution"
+        }
+      ]
+    },
+    {
+      "source": "sean-carroll",
+      "target": "sergiu-pasca",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Mindscape",
+          "podcastId": "mindscape",
+          "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+          "url": "https://preposterousuniverse.com/podcast/2026/11/30/376-sergiu-pasca-on-what-we-can-learn-from-artificial-brain-organoids/"
         }
       ]
     },
