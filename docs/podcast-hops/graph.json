@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:33:54Z",
+  "generatedAt": "2026-12-07T17:41:35Z",
   "defaultFrom": "Eric Smith",
   "defaultTo": "Chiara Marletto",
   "podcasts": [
@@ -10,10 +10,10 @@
         "Dwarkesh Patel"
       ],
       "episodeCount": 128,
-      "rssItems": 149,
+      "rssItems": 150,
       "guestCount": 107,
-      "newItems": 3,
-      "reusedItems": 146
+      "newItems": 1,
+      "reusedItems": 149
     },
     {
       "id": "toe",
@@ -21,11 +21,11 @@
       "hosts": [
         "Curt Jaimungal"
       ],
-      "episodeCount": 329,
-      "rssItems": 375,
-      "guestCount": 230,
-      "newItems": 1,
-      "reusedItems": 374
+      "episodeCount": 331,
+      "rssItems": 377,
+      "guestCount": 232,
+      "newItems": 2,
+      "reusedItems": 375
     },
     {
       "id": "dissenter",
@@ -33,11 +33,11 @@
       "hosts": [
         "Ricardo Lopes"
       ],
-      "episodeCount": 1300,
-      "rssItems": 1332,
-      "guestCount": 1096,
+      "episodeCount": 1303,
+      "rssItems": 1335,
+      "guestCount": 1099,
       "newItems": 3,
-      "reusedItems": 1329
+      "reusedItems": 1332
     },
     {
       "id": "jim-rutt",
@@ -58,8 +58,8 @@
       "episodeCount": 47,
       "rssItems": 274,
       "guestCount": 29,
-      "newItems": 1,
-      "reusedItems": 273
+      "newItems": 0,
+      "reusedItems": 274
     },
     {
       "id": "lex-fridman",
@@ -68,9 +68,9 @@
         "Lex Fridman"
       ],
       "episodeCount": 475,
-      "rssItems": 505,
+      "rssItems": 506,
       "guestCount": 412,
-      "newItems": 0,
+      "newItems": 1,
       "reusedItems": 505
     },
     {
@@ -80,10 +80,10 @@
         "Sean Carroll"
       ],
       "episodeCount": 351,
-      "rssItems": 455,
+      "rssItems": 456,
       "guestCount": 354,
       "newItems": 1,
-      "reusedItems": 454
+      "reusedItems": 455
     },
     {
       "id": "cwt",
@@ -94,8 +94,8 @@
       "episodeCount": 297,
       "rssItems": 308,
       "guestCount": 277,
-      "newItems": 1,
-      "reusedItems": 307
+      "newItems": 0,
+      "reusedItems": 308
     },
     {
       "id": "foresight",
@@ -103,11 +103,11 @@
       "hosts": [
         "Allison Duettmann"
       ],
-      "episodeCount": 213,
-      "rssItems": 229,
+      "episodeCount": 214,
+      "rssItems": 230,
       "guestCount": 280,
       "newItems": 1,
-      "reusedItems": 228
+      "reusedItems": 229
     },
     {
       "id": "existential-hope",
@@ -115,10 +115,10 @@
       "hosts": [
         "Allison Duettmann"
       ],
-      "episodeCount": 35,
-      "rssItems": 46,
-      "guestCount": 35,
-      "newItems": 0,
+      "episodeCount": 36,
+      "rssItems": 47,
+      "guestCount": 36,
+      "newItems": 1,
       "reusedItems": 46
     },
     {
@@ -127,10 +127,10 @@
       "hosts": [
         "Tim Scarfe"
       ],
-      "episodeCount": 177,
-      "rssItems": 274,
-      "guestCount": 173,
-      "newItems": 0,
+      "episodeCount": 178,
+      "rssItems": 275,
+      "guestCount": 174,
+      "newItems": 1,
       "reusedItems": 274
     },
     {
@@ -152,10 +152,10 @@
         "Logan Chipkin"
       ],
       "episodeCount": 18,
-      "rssItems": 42,
+      "rssItems": 43,
       "guestCount": 18,
       "newItems": 1,
-      "reusedItems": 41
+      "reusedItems": 42
     },
     {
       "id": "complexity",
@@ -173,11 +173,11 @@
       "hosts": [
         "Fanni Melles"
       ],
-      "episodeCount": 237,
-      "rssItems": 782,
-      "guestCount": 211,
-      "newItems": 4,
-      "reusedItems": 778
+      "episodeCount": 239,
+      "rssItems": 788,
+      "guestCount": 212,
+      "newItems": 6,
+      "reusedItems": 782
     },
     {
       "id": "tim-ferriss",
@@ -185,11 +185,11 @@
       "hosts": [
         "Tim Ferriss"
       ],
-      "episodeCount": 698,
-      "rssItems": 895,
+      "episodeCount": 699,
+      "rssItems": 896,
       "guestCount": 645,
       "newItems": 1,
-      "reusedItems": 894
+      "reusedItems": 895
     },
     {
       "id": "arjun-khemani",
@@ -200,8 +200,8 @@
       "episodeCount": 48,
       "rssItems": 48,
       "guestCount": 48,
-      "newItems": 2,
-      "reusedItems": 46
+      "newItems": 0,
+      "reusedItems": 48
     },
     {
       "id": "network-state",
@@ -219,19 +219,19 @@
       "id": "a16z",
       "name": "The a16z Show",
       "hosts": [],
-      "episodeCount": 370,
+      "episodeCount": 373,
       "rssItems": 1000,
-      "guestCount": 288,
+      "guestCount": 290,
       "newItems": 7,
       "reusedItems": 993
     }
   ],
   "stats": {
-    "people": 3812,
-    "links": 4599,
-    "episodes": 4859,
+    "people": 3821,
+    "links": 4607,
+    "episodes": 4873,
     "newItems": 26,
-    "reusedItems": 6875,
+    "reusedItems": 6894,
     "extractor": "spacy+parsers",
     "defaultHops": 2,
     "defaultPath": [
@@ -245,7 +245,7 @@
       "id": "ricardo-lopes",
       "name": "Ricardo Lopes",
       "isHost": true,
-      "episodeCount": 1300,
+      "episodeCount": 1303,
       "podcasts": [
         "dissenter"
       ]
@@ -254,7 +254,7 @@
       "id": "tim-ferriss",
       "name": "Tim Ferriss",
       "isHost": true,
-      "episodeCount": 698,
+      "episodeCount": 699,
       "podcasts": [
         "tim-ferriss"
       ]
@@ -284,7 +284,7 @@
       "id": "curt-jaimungal",
       "name": "Curt Jaimungal",
       "isHost": true,
-      "episodeCount": 329,
+      "episodeCount": 331,
       "podcasts": [
         "toe"
       ]
@@ -310,7 +310,7 @@
       "id": "allison-duettmann",
       "name": "Allison Duettmann",
       "isHost": true,
-      "episodeCount": 249,
+      "episodeCount": 251,
       "podcasts": [
         "foresight",
         "existential-hope",
@@ -321,7 +321,7 @@
       "id": "fanni-melles",
       "name": "Fanni Melles",
       "isHost": true,
-      "episodeCount": 237,
+      "episodeCount": 239,
       "podcasts": [
         "wtf4cities"
       ]
@@ -330,7 +330,7 @@
       "id": "tim-scarfe",
       "name": "Tim Scarfe",
       "isHost": true,
-      "episodeCount": 177,
+      "episodeCount": 178,
       "podcasts": [
         "mlst"
       ]
@@ -1066,6 +1066,17 @@
       ]
     },
     {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "isHost": false,
+      "episodeCount": 6,
+      "podcasts": [
+        "lex-fridman",
+        "cwt",
+        "a16z"
+      ]
+    },
+    {
       "id": "adam-brown",
       "name": "Adam Brown",
       "isHost": false,
@@ -1334,17 +1345,6 @@
         "toe",
         "lex-fridman",
         "mindscape"
-      ]
-    },
-    {
-      "id": "sam-altman",
-      "name": "Sam Altman",
-      "isHost": false,
-      "episodeCount": 5,
-      "podcasts": [
-        "lex-fridman",
-        "cwt",
-        "a16z"
       ]
     },
     {
@@ -2439,6 +2439,16 @@
       "episodeCount": 3,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "ed-boyden",
+      "name": "Ed Boyden",
+      "isHost": false,
+      "episodeCount": 3,
+      "podcasts": [
+        "cwt",
+        "foresight"
       ]
     },
     {
@@ -4672,16 +4682,6 @@
       ]
     },
     {
-      "id": "ed-boyden",
-      "name": "Ed Boyden",
-      "isHost": false,
-      "episodeCount": 2,
-      "podcasts": [
-        "cwt",
-        "foresight"
-      ]
-    },
-    {
       "id": "ed-cooke",
       "name": "Ed Cooke",
       "isHost": false,
@@ -5214,6 +5214,15 @@
       "podcasts": [
         "lex-fridman",
         "network-state"
+      ]
+    },
+    {
+      "id": "jason-fried",
+      "name": "Jason Fried",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "tim-ferriss"
       ]
     },
     {
@@ -6516,6 +6525,15 @@
       ]
     },
     {
+      "id": "paul-o-callaghan",
+      "name": "Paul O'Callaghan",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "wtf4cities"
+      ]
+    },
+    {
       "id": "paul-raymond-robichaud",
       "name": "Paul Raymond-Robichaud",
       "isHost": false,
@@ -7205,6 +7223,16 @@
       "episodeCount": 2,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "tania-lombrozo",
+      "name": "Tania Lombrozo",
+      "isHost": false,
+      "episodeCount": 2,
+      "podcasts": [
+        "dissenter",
+        "mindscape"
       ]
     },
     {
@@ -11098,6 +11126,15 @@
       ]
     },
     {
+      "id": "bret-beheim",
+      "name": "Bret Beheim",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
+      ]
+    },
+    {
       "id": "bret-weinstein",
       "name": "Bret Weinstein",
       "isHost": false,
@@ -14239,6 +14276,15 @@
       ]
     },
     {
+      "id": "databricks-ceo-ali-ghodsi",
+      "name": "Databricks CEO Ali Ghodsi",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
+      ]
+    },
+    {
       "id": "dating-strategies",
       "name": "Dating Strategies",
       "isHost": false,
@@ -15163,6 +15209,15 @@
       "episodeCount": 1,
       "podcasts": [
         "lex-fridman"
+      ]
+    },
+    {
+      "id": "di-di",
+      "name": "Di Di",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "dissenter"
       ]
     },
     {
@@ -17443,6 +17498,15 @@
       ]
     },
     {
+      "id": "gena-gorlin",
+      "name": "Gena Gorlin",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "existential-hope"
+      ]
+    },
+    {
       "id": "generation-speech-recognition",
       "name": "Generation Speech Recognition",
       "isHost": false,
@@ -18937,6 +19001,15 @@
       ]
     },
     {
+      "id": "igor-pikovski",
+      "name": "Igor Pikovski",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "toe"
+      ]
+    },
+    {
       "id": "ilan-gur-fireside-chat",
       "name": "Ilan Gur Fireside Chat",
       "isHost": false,
@@ -19855,15 +19928,6 @@
       ]
     },
     {
-      "id": "jason-fried",
-      "name": "Jason Fried",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "tim-ferriss"
-      ]
-    },
-    {
       "id": "jason-furman",
       "name": "Jason Furman",
       "isHost": false,
@@ -20284,6 +20348,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "jeremy-avigad",
+      "name": "Jeremy Avigad",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "mlst"
       ]
     },
     {
@@ -22327,6 +22400,15 @@
       "episodeCount": 1,
       "podcasts": [
         "dissenter"
+      ]
+    },
+    {
+      "id": "kevin-buzzard",
+      "name": "Kevin Buzzard",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "toe"
       ]
     },
     {
@@ -27604,6 +27686,15 @@
       ]
     },
     {
+      "id": "pangram-s-max-spero",
+      "name": "Pangram’s Max Spero",
+      "isHost": false,
+      "episodeCount": 1,
+      "podcasts": [
+        "a16z"
+      ]
+    },
+    {
       "id": "paper-haul",
       "name": "Paper Haul",
       "isHost": false,
@@ -32821,15 +32912,6 @@
       "episodeCount": 1,
       "podcasts": [
         "wtf4cities"
-      ]
-    },
-    {
-      "id": "tania-lombrozo",
-      "name": "Tania Lombrozo",
-      "isHost": false,
-      "episodeCount": 1,
-      "podcasts": [
-        "mindscape"
       ]
     },
     {
@@ -41066,6 +41148,25 @@
     },
     {
       "source": "allison-duettmann",
+      "target": "ed-boyden",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Incentives in Science | Ed Boyden",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/incentives-in-science-ed-boyden"
+        },
+        {
+          "podcast": "Foresight Institute Radio",
+          "podcastId": "foresight",
+          "title": "Ed Boyden | Technological Path to Whole Brain Simulation @ Vision Weekend USA 2025",
+          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/ed-boyden-technological-path-to-whole-brain-simulation-visio"
+        }
+      ]
+    },
+    {
+      "source": "allison-duettmann",
       "target": "eli-dourado",
       "value": 2,
       "episodes": [
@@ -44353,6 +44454,25 @@
     },
     {
       "source": "fanni-melles",
+      "target": "paul-o-callaghan",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Cities of the future will be spongy - Paul O'Callaghan (488)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Cities-of-the-future-will-be-spongy---Paul-OCallaghan-488-e3qo31t"
+        },
+        {
+          "podcast": "WTF4Cities",
+          "podcastId": "wtf4cities",
+          "title": "Weave the future from imagination - Paul O'Callaghan (488)",
+          "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Weave-the-future-from-imagination---Paul-OCallaghan-488-e3qo2sv"
+        }
+      ]
+    },
+    {
+      "source": "fanni-melles",
       "target": "stuart-cowan",
       "value": 2,
       "episodes": [
@@ -44918,6 +45038,25 @@
           "podcastId": "tim-ferriss",
           "title": "#421: Dr. Jane Goodall — The Legend, The Lessons, The Hope",
           "url": "gid://art19-episode-locator/V0/o8IgQTHvmQOTMtNIkVNdTsKj27vqxYiSvD3drxM6Eek"
+        }
+      ]
+    },
+    {
+      "source": "jason-fried",
+      "target": "tim-ferriss",
+      "value": 2,
+      "episodes": [
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
+          "url": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU"
+        },
+        {
+          "podcast": "The Tim Ferriss Show",
+          "podcastId": "tim-ferriss",
+          "title": "#329: Jason Fried — How to Live Life on Your Own Terms",
+          "url": "gid://art19-episode-locator/V0/y53h3aW-n9Z5oEceldEPVDucwsDqxX0MJGK3Gq9qbYM"
         }
       ]
     },
@@ -51084,19 +51223,6 @@
     },
     {
       "source": "allison-duettmann",
-      "target": "ed-boyden",
-      "value": 1,
-      "episodes": [
-        {
-          "podcast": "Foresight Institute Radio",
-          "podcastId": "foresight",
-          "title": "Ed Boyden | Technological Path to Whole Brain Simulation @ Vision Weekend USA 2025",
-          "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/ed-boyden-technological-path-to-whole-brain-simulation-visio"
-        }
-      ]
-    },
-    {
-      "source": "allison-duettmann",
       "target": "ed-finn",
       "value": 1,
       "episodes": [
@@ -51352,6 +51478,19 @@
           "podcastId": "foresight",
           "title": "David Friedman | Gaming the Future, Chapter 4: SKIM THE MANUAL | Intelligent Voluntary Cooperation.",
           "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/6527e4f6d5cc0400128c85c3"
+        }
+      ]
+    },
+    {
+      "source": "allison-duettmann",
+      "target": "gena-gorlin",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Existential Hope",
+          "podcastId": "existential-hope",
+          "title": "How to be more ambitious without burning out | Gena Gorlin",
+          "url": "https://shows.acast.com/the-existential-hope-podcast/episodes/6b102600999d920bf3bee81f"
         }
       ]
     },
@@ -59221,6 +59360,19 @@
       ]
     },
     {
+      "source": "bret-beheim",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1341 Bret Beheim: Wealth Inequality in Subsistence Societies, and Cultural Change",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1341-Bret-Beheim-Wealth-Inequality-in-Subsistence-Societies--and-Cultural-Change-e3kqfcu"
+        }
+      ]
+    },
+    {
       "source": "bret-weinstein",
       "target": "lex-fridman",
       "value": 1,
@@ -65020,6 +65172,19 @@
     },
     {
       "source": "curt-jaimungal",
+      "target": "igor-pikovski",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Igor Pikovski: If This Detector Clicks, It Will Make Physics History",
+          "url": "b2774190-f1e2-11f1-8825-1b6e15a2e829"
+        }
+      ]
+    },
+    {
+      "source": "curt-jaimungal",
       "target": "jb-manchak",
       "value": 1,
       "episodes": [
@@ -65236,6 +65401,19 @@
           "podcastId": "toe",
           "title": "Juan Maldacena: Geometry as Entanglement, and the Emergence of Spacetime",
           "url": "4d36ee96-45a0-11f1-8af0-e742ad681e99"
+        }
+      ]
+    },
+    {
+      "source": "curt-jaimungal",
+      "target": "kevin-buzzard",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Theories of Everything",
+          "podcastId": "toe",
+          "title": "Kevin Buzzard: Prove the Riemann Hypothesis. Make No Mistakes.",
+          "url": "6523b96c-ee10-11f1-8163-8b986c137f14"
         }
       ]
     },
@@ -69110,6 +69288,19 @@
           "podcastId": "lex-fridman",
           "title": "#265 – Devon Larratt: Arm Wrestling",
           "url": "https://lexfridman.com/devon-larratt/?utm_source=rss&utm_medium=rss&utm_campaign=devon-larratt"
+        }
+      ]
+    },
+    {
+      "source": "di-di",
+      "target": "ricardo-lopes",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1339 Di Di - Divine Meets Digital: Tech Workers and Religion in the U.S. and China",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1339-Di-Di---Divine-Meets-Digital-Tech-Workers-and-Religion-in-the-U-S--and-China-e3t4pd5"
         }
       ]
     },
@@ -79267,19 +79458,6 @@
       ]
     },
     {
-      "source": "jason-fried",
-      "target": "tim-ferriss",
-      "value": 1,
-      "episodes": [
-        {
-          "podcast": "The Tim Ferriss Show",
-          "podcastId": "tim-ferriss",
-          "title": "#329: Jason Fried — How to Live Life on Your Own Terms",
-          "url": "gid://art19-episode-locator/V0/y53h3aW-n9Z5oEceldEPVDucwsDqxX0MJGK3Gq9qbYM"
-        }
-      ]
-    },
-    {
       "source": "jason-furman",
       "target": "tyler-cowen",
       "value": 1,
@@ -79848,6 +80026,19 @@
           "podcastId": "dissenter",
           "title": "#992 Jerald Mosley - Sex Workers and Their Clients: In Their Own Words",
           "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/992-Jerald-Mosley---Sex-Workers-and-Their-Clients-In-Their-Own-Words-e2ndup5"
+        }
+      ]
+    },
+    {
+      "source": "jeremy-avigad",
+      "target": "tim-scarfe",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "Machine Learning Street Talk",
+          "podcastId": "mlst",
+          "title": "AI Can Prove It. Does It Understand It? — Jeremy Avigad",
+          "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/AI-Can-Prove-It--Does-It-Understand-It---Jeremy-Avigad-e3tnc5i"
         }
       ]
     },
@@ -95825,6 +96016,19 @@
           "podcastId": "dissenter",
           "title": "#597 Talya Miron-Shatz - Your Life Depends on It; Medical Decision-Making",
           "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/597-Talya-Miron-Shatz---Your-Life-Depends-on-It-Medical-Decision-Making-e1arbon"
+        }
+      ]
+    },
+    {
+      "source": "ricardo-lopes",
+      "target": "tania-lombrozo",
+      "value": 1,
+      "episodes": [
+        {
+          "podcast": "The Dissenter",
+          "podcastId": "dissenter",
+          "title": "#1340 Tania Lombrozo - Why We Ask Why: The Science of Explanation and The Human Drive to Understand",
+          "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1340-Tania-Lombrozo---Why-We-Ask-Why-The-Science-of-Explanation-and-The-Human-Drive-to-Understand-e3s7j6h"
         }
       ]
     },

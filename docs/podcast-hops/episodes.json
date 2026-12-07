@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T17:33:54Z",
-  "episodeCount": 7435,
+  "updatedAt": "2026-12-07T17:41:35Z",
+  "episodeCount": 7461,
   "episodes": {
     "a16z::0084a34a-1f5a-45ee-b946-4a020f7123a2": {
       "id": "a16z::0084a34a-1f5a-45ee-b946-4a020f7123a2",
@@ -510,6 +510,18 @@
       "url": "https://a16z.simplecast.com/episodes/the-what-who-and-when-with-ipos-Dn8HHS0N",
       "guid": "0d946f44-7c81-4306-ba56-6877e9033010",
       "guests": [],
+      "hosts": []
+    },
+    "a16z::0d9fc9b0-00c9-46de-8741-f9fc93f0da49": {
+      "id": "a16z::0d9fc9b0-00c9-46de-8741-f9fc93f0da49",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
+      "url": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX",
+      "guid": "0d9fc9b0-00c9-46de-8741-f9fc93f0da49",
+      "guests": [
+        "Pangram’s Max Spero"
+      ],
       "hosts": []
     },
     "a16z::0da180ec-90f1-4a0e-9266-bf4142a2d289": {
@@ -1263,6 +1275,16 @@
       ],
       "hosts": []
     },
+    "a16z::21de7600-6c22-45c8-972c-a080eb6ceb76": {
+      "id": "a16z::21de7600-6c22-45c8-972c-a080eb6ceb76",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+      "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
+      "guid": "21de7600-6c22-45c8-972c-a080eb6ceb76",
+      "guests": [],
+      "hosts": []
+    },
     "a16z::21f4d29a-ea9e-4608-a1fb-2359a3fe53be": {
       "id": "a16z::21f4d29a-ea9e-4608-a1fb-2359a3fe53be",
       "podcastId": "a16z",
@@ -1587,6 +1609,16 @@
       "guests": [
         "Beyang Liu"
       ],
+      "hosts": []
+    },
+    "a16z::2d056655-86f3-47c8-8ec1-05032fda128f": {
+      "id": "a16z::2d056655-86f3-47c8-8ec1-05032fda128f",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "url": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c",
+      "guid": "2d056655-86f3-47c8-8ec1-05032fda128f",
+      "guests": [],
       "hosts": []
     },
     "a16z::2d904eaa-913b-4dca-bfce-3bc8b61b55ce": {
@@ -2577,6 +2609,16 @@
       ],
       "hosts": []
     },
+    "a16z::4791b7dd-b149-47de-9adf-b12621a29677": {
+      "id": "a16z::4791b7dd-b149-47de-9adf-b12621a29677",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "Who Decides Which AI Model Is Best? | Arena",
+      "url": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c",
+      "guid": "4791b7dd-b149-47de-9adf-b12621a29677",
+      "guests": [],
+      "hosts": []
+    },
     "a16z::481f96fa-c590-4956-97b5-98975dcdbf92": {
       "id": "a16z::481f96fa-c590-4956-97b5-98975dcdbf92",
       "podcastId": "a16z",
@@ -3233,6 +3275,16 @@
       "title": "The State of Markets",
       "url": "https://a16z.simplecast.com/episodes/the-state-of-markets-uuopmdKY",
       "guid": "5dc32af1-cc35-40bd-8bb9-74efdff4f30b",
+      "guests": [],
+      "hosts": []
+    },
+    "a16z::5e41a830-9e38-4a53-a9d1-a614a5dea134": {
+      "id": "a16z::5e41a830-9e38-4a53-a9d1-a614a5dea134",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
+      "guid": "5e41a830-9e38-4a53-a9d1-a614a5dea134",
       "guests": [],
       "hosts": []
     },
@@ -4120,6 +4172,18 @@
       "url": "https://a16z.simplecast.com/episodes/aram-x-jen-x-dg-draft-dXGKJks2",
       "guid": "781f4d11-3ef1-471d-9680-36696e7d10e5",
       "guests": [],
+      "hosts": []
+    },
+    "a16z::78f3f524-150e-4c2a-8300-c4d32ee780dd": {
+      "id": "a16z::78f3f524-150e-4c2a-8300-c4d32ee780dd",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+      "guid": "78f3f524-150e-4c2a-8300-c4d32ee780dd",
+      "guests": [
+        "Sam Altman"
+      ],
       "hosts": []
     },
     "a16z::791f248f-9126-46be-8748-c6c974d29956": {
@@ -7329,6 +7393,18 @@
       "url": "https://a16z.simplecast.com/episodes/the-narrow-waist-of-the-internet-yXVWyNAd",
       "guid": "da40a787-6c47-40bc-8585-e1f4f660965c",
       "guests": [],
+      "hosts": []
+    },
+    "a16z::dac45005-6238-49b9-88ff-38c69d17b61d": {
+      "id": "a16z::dac45005-6238-49b9-88ff-38c69d17b61d",
+      "podcastId": "a16z",
+      "podcast": "The a16z Show",
+      "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "guid": "dac45005-6238-49b9-88ff-38c69d17b61d",
+      "guests": [
+        "Databricks CEO Ali Ghodsi"
+      ],
       "hosts": []
     },
     "a16z::dad00261-f3d1-4d2a-bf39-ce0cc14b7957": {
@@ -13990,6 +14066,18 @@
       "guests": [
         "Chiara Marletto"
       ],
+      "hosts": [
+        "Logan Chipkin"
+      ]
+    },
+    "conjecture::conjectureinstitute.podbean.com/b0963213-2f50-301b-a7af-48a46e5727cc": {
+      "id": "conjecture::conjectureinstitute.podbean.com/b0963213-2f50-301b-a7af-48a46e5727cc",
+      "podcastId": "conjecture",
+      "podcast": "Conjecture Institute",
+      "title": "Civilization, Module 7: Freedom of Speech",
+      "url": "https://conjectureinstitute.podbean.com/e/civilization-module-7-freedom-of-speech/",
+      "guid": "conjectureinstitute.podbean.com/b0963213-2f50-301b-a7af-48a46e5727cc",
+      "guests": [],
       "hosts": [
         "Logan Chipkin"
       ]
@@ -22690,6 +22778,20 @@
         "Ricardo Lopes"
       ]
     },
+    "dissenter::39956e21-3c18-4a16-8bae-c2751b4a3e9b": {
+      "id": "dissenter::39956e21-3c18-4a16-8bae-c2751b4a3e9b",
+      "podcastId": "dissenter",
+      "podcast": "The Dissenter",
+      "title": "#1341 Bret Beheim: Wealth Inequality in Subsistence Societies, and Cultural Change",
+      "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1341-Bret-Beheim-Wealth-Inequality-in-Subsistence-Societies--and-Cultural-Change-e3kqfcu",
+      "guid": "39956e21-3c18-4a16-8bae-c2751b4a3e9b",
+      "guests": [
+        "Bret Beheim"
+      ],
+      "hosts": [
+        "Ricardo Lopes"
+      ]
+    },
     "dissenter::39bef83e-b6cc-402e-b577-f21e6e37a860": {
       "id": "dissenter::39bef83e-b6cc-402e-b577-f21e6e37a860",
       "podcastId": "dissenter",
@@ -28804,6 +28906,20 @@
         "Ricardo Lopes"
       ]
     },
+    "dissenter::90315c5e-125b-47e5-8ffc-3bee3b5eecf0": {
+      "id": "dissenter::90315c5e-125b-47e5-8ffc-3bee3b5eecf0",
+      "podcastId": "dissenter",
+      "podcast": "The Dissenter",
+      "title": "#1340 Tania Lombrozo - Why We Ask Why: The Science of Explanation and The Human Drive to Understand",
+      "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1340-Tania-Lombrozo---Why-We-Ask-Why-The-Science-of-Explanation-and-The-Human-Drive-to-Understand-e3s7j6h",
+      "guid": "90315c5e-125b-47e5-8ffc-3bee3b5eecf0",
+      "guests": [
+        "Tania Lombrozo"
+      ],
+      "hosts": [
+        "Ricardo Lopes"
+      ]
+    },
     "dissenter::906b11b4-f4ca-49ed-82bb-37f1962b01eb": {
       "id": "dissenter::906b11b4-f4ca-49ed-82bb-37f1962b01eb",
       "podcastId": "dissenter",
@@ -32297,6 +32413,20 @@
       "guid": "be61beb8-d5f6-4e36-b67b-70752cc2e3dd",
       "guests": [
         "Karenleigh Overmann"
+      ],
+      "hosts": [
+        "Ricardo Lopes"
+      ]
+    },
+    "dissenter::be8fcde1-f4c4-4937-bf8f-453e1e9232f1": {
+      "id": "dissenter::be8fcde1-f4c4-4937-bf8f-453e1e9232f1",
+      "podcastId": "dissenter",
+      "podcast": "The Dissenter",
+      "title": "#1339 Di Di - Divine Meets Digital: Tech Workers and Religion in the U.S. and China",
+      "url": "https://podcasters.spotify.com/pod/show/thedissenter/episodes/1339-Di-Di---Divine-Meets-Digital-Tech-Workers-and-Religion-in-the-U-S--and-China-e3t4pd5",
+      "guid": "be8fcde1-f4c4-4937-bf8f-453e1e9232f1",
+      "guests": [
+        "Di Di"
       ],
       "hosts": [
         "Ricardo Lopes"
@@ -38822,6 +38952,18 @@
         "Dwarkesh Patel"
       ]
     },
+    "dwarkesh::substack:post:227563037": {
+      "id": "dwarkesh::substack:post:227563037",
+      "podcastId": "dwarkesh",
+      "podcast": "Dwarkesh Podcast",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "guid": "substack:post:227563037",
+      "guests": [],
+      "hosts": [
+        "Dwarkesh Patel"
+      ]
+    },
     "dwarkesh::substack:post:53132062": {
       "id": "dwarkesh::substack:post:53132062",
       "podcastId": "dwarkesh",
@@ -39789,6 +39931,20 @@
       "guid": "6af399951f5126ac85e06516",
       "guests": [
         "Genevieve Shea"
+      ],
+      "hosts": [
+        "Allison Duettmann"
+      ]
+    },
+    "existential-hope::6b102600999d920bf3bee81f": {
+      "id": "existential-hope::6b102600999d920bf3bee81f",
+      "podcastId": "existential-hope",
+      "podcast": "Existential Hope",
+      "title": "How to be more ambitious without burning out | Gena Gorlin",
+      "url": "https://shows.acast.com/the-existential-hope-podcast/episodes/6b102600999d920bf3bee81f",
+      "guid": "6b102600999d920bf3bee81f",
+      "guests": [
+        "Gena Gorlin"
       ],
       "hosts": [
         "Allison Duettmann"
@@ -41812,6 +41968,20 @@
       "guid": "6b06de7fa9c5ddbf57154e24",
       "guests": [
         "Kathleen Fisher"
+      ],
+      "hosts": [
+        "Allison Duettmann"
+      ]
+    },
+    "foresight::6b06df329b49e9d6e5194c6a": {
+      "id": "foresight::6b06df329b49e9d6e5194c6a",
+      "podcastId": "foresight",
+      "podcast": "Foresight Institute Radio",
+      "title": "Incentives in Science | Ed Boyden",
+      "url": "https://shows.acast.com/the-foresight-institute-podcast/episodes/incentives-in-science-ed-boyden",
+      "guid": "6b06df329b49e9d6e5194c6a",
+      "guests": [
+        "Ed Boyden"
       ],
       "hosts": [
         "Allison Duettmann"
@@ -56846,6 +57016,18 @@
         "Lex Fridman"
       ]
     },
+    "lex-fridman::https://lexfridman.com/?p=7841": {
+      "id": "lex-fridman::https://lexfridman.com/?p=7841",
+      "podcastId": "lex-fridman",
+      "podcast": "Lex Fridman Podcast",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "guid": "https://lexfridman.com/?p=7841",
+      "guests": [],
+      "hosts": [
+        "Lex Fridman"
+      ]
+    },
     "mindscape::0021b522-f377-4731-a1f6-186a5b115df6": {
       "id": "mindscape::0021b522-f377-4731-a1f6-186a5b115df6",
       "podcastId": "mindscape",
@@ -57962,6 +58144,18 @@
       "guests": [
         "Yascha Mounk"
       ],
+      "hosts": [
+        "Sean Carroll"
+      ]
+    },
+    "mindscape::ce241b34-747f-4368-ad20-6525e5732e3b": {
+      "id": "mindscape::ce241b34-747f-4368-ad20-6525e5732e3b",
+      "podcastId": "mindscape",
+      "podcast": "Mindscape",
+      "title": "Ask Me Anything | December 2026",
+      "url": "https://preposterousuniverse.com/podcast/2026/12/07/ama-december-2026/",
+      "guid": "ce241b34-747f-4368-ad20-6525e5732e3b",
+      "guests": [],
       "hosts": [
         "Sean Carroll"
       ]
@@ -65168,6 +65362,20 @@
       "guid": "912b42eb-c444-4f87-9c8d-0859806c191f",
       "guests": [
         "Chris Kempes"
+      ],
+      "hosts": [
+        "Tim Scarfe"
+      ]
+    },
+    "mlst::91d507be-0e7a-4822-8b8c-ab0d1344b2fe": {
+      "id": "mlst::91d507be-0e7a-4822-8b8c-ab0d1344b2fe",
+      "podcastId": "mlst",
+      "podcast": "Machine Learning Street Talk",
+      "title": "AI Can Prove It. Does It Understand It? — Jeremy Avigad",
+      "url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/AI-Can-Prove-It--Does-It-Understand-It---Jeremy-Avigad-e3tnc5i",
+      "guid": "91d507be-0e7a-4822-8b8c-ab0d1344b2fe",
+      "guests": [
+        "Jeremy Avigad"
       ],
       "hosts": [
         "Tim Scarfe"
@@ -75945,6 +76153,20 @@
         "Tim Ferriss"
       ]
     },
+    "tim-ferriss::gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU": {
+      "id": "tim-ferriss::gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
+      "podcastId": "tim-ferriss",
+      "podcast": "The Tim Ferriss Show",
+      "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
+      "url": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
+      "guid": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
+      "guests": [
+        "Jason Fried"
+      ],
+      "hosts": [
+        "Tim Ferriss"
+      ]
+    },
     "tim-ferriss::gid://art19-episode-locator/V0/ZWBUR8msRuiQCSM2AwV8CfxQHM4_6z002Q4xkEoW_zo": {
       "id": "tim-ferriss::gid://art19-episode-locator/V0/ZWBUR8msRuiQCSM2AwV8CfxQHM4_6z002Q4xkEoW_zo",
       "podcastId": "tim-ferriss",
@@ -81233,6 +81455,20 @@
         "Curt Jaimungal"
       ]
     },
+    "toe::6523b96c-ee10-11f1-8163-8b986c137f14": {
+      "id": "toe::6523b96c-ee10-11f1-8163-8b986c137f14",
+      "podcastId": "toe",
+      "podcast": "Theories of Everything",
+      "title": "Kevin Buzzard: Prove the Riemann Hypothesis. Make No Mistakes.",
+      "url": "6523b96c-ee10-11f1-8163-8b986c137f14",
+      "guid": "6523b96c-ee10-11f1-8163-8b986c137f14",
+      "guests": [
+        "Kevin Buzzard"
+      ],
+      "hosts": [
+        "Curt Jaimungal"
+      ]
+    },
     "toe::66b2a9c0-87db-11ef-abc3-1b1596c9d3fc": {
       "id": "toe::66b2a9c0-87db-11ef-abc3-1b1596c9d3fc",
       "podcastId": "toe",
@@ -82661,6 +82897,20 @@
       "url": "https://youtube.com/TheoriesOfEverything",
       "guid": "afa9b920-7428-11ed-9110-631f3b020b24",
       "guests": [],
+      "hosts": [
+        "Curt Jaimungal"
+      ]
+    },
+    "toe::b2774190-f1e2-11f1-8825-1b6e15a2e829": {
+      "id": "toe::b2774190-f1e2-11f1-8825-1b6e15a2e829",
+      "podcastId": "toe",
+      "podcast": "Theories of Everything",
+      "title": "Igor Pikovski: If This Detector Clicks, It Will Make Physics History",
+      "url": "b2774190-f1e2-11f1-8825-1b6e15a2e829",
+      "guid": "b2774190-f1e2-11f1-8825-1b6e15a2e829",
+      "guests": [
+        "Igor Pikovski"
+      ],
       "hosts": [
         "Curt Jaimungal"
       ]
@@ -89103,6 +89353,20 @@
         "Fanni Melles"
       ]
     },
+    "wtf4cities::1c9e664d-4ed5-442a-86c5-d3899d058446": {
+      "id": "wtf4cities::1c9e664d-4ed5-442a-86c5-d3899d058446",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "Cities of the future will be spongy - Paul O'Callaghan (488)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Cities-of-the-future-will-be-spongy---Paul-OCallaghan-488-e3qo31t",
+      "guid": "1c9e664d-4ed5-442a-86c5-d3899d058446",
+      "guests": [
+        "Paul O'Callaghan"
+      ],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
     "wtf4cities::1d400e7c-d3e3-40bf-b358-4b9d17dd136b": {
       "id": "wtf4cities::1d400e7c-d3e3-40bf-b358-4b9d17dd136b",
       "podcastId": "wtf4cities",
@@ -89403,6 +89667,18 @@
       "guests": [
         "Erick A. Brimen"
       ],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
+    "wtf4cities::22a76d50-0f52-4c04-a5bf-6b3fcedc303e": {
+      "id": "wtf4cities::22a76d50-0f52-4c04-a5bf-6b3fcedc303e",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "China's sponge cities alleviate urban flooding and water shortage (487)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Chinas-sponge-cities-alleviate-urban-flooding-and-water-shortage-487-e3qo35a",
+      "guid": "22a76d50-0f52-4c04-a5bf-6b3fcedc303e",
+      "guests": [],
       "hosts": [
         "Fanni Melles"
       ]
@@ -90341,6 +90617,18 @@
         "Fanni Melles"
       ]
     },
+    "wtf4cities::3799c6ec-7c80-4416-b2be-f4f11ccec29d": {
+      "id": "wtf4cities::3799c6ec-7c80-4416-b2be-f4f11ccec29d",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "From reacting to problems to anticipating them - Oscar Huerta Melchor (486)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/From-reacting-to-problems-to-anticipating-them---Oscar-Huerta-Melchor-486-e3snle0",
+      "guid": "3799c6ec-7c80-4416-b2be-f4f11ccec29d",
+      "guests": [],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
     "wtf4cities::37c0c24b-966f-49a6-b04f-ab785f15af53": {
       "id": "wtf4cities::37c0c24b-966f-49a6-b04f-ab785f15af53",
       "podcastId": "wtf4cities",
@@ -90701,6 +90989,20 @@
       "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/204I_Trailer_Josh-Dry--Director-of-Business-Development-at-Cogo-e2csfur",
       "guid": "40084572-392f-4367-92d7-7f1f1f707734",
       "guests": [],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
+    "wtf4cities::404d0542-8f12-4ade-8bdd-34ebe89a378b": {
+      "id": "wtf4cities::404d0542-8f12-4ade-8bdd-34ebe89a378b",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "Weave the future from imagination - Paul O'Callaghan (488)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Weave-the-future-from-imagination---Paul-OCallaghan-488-e3qo2sv",
+      "guid": "404d0542-8f12-4ade-8bdd-34ebe89a378b",
+      "guests": [
+        "Paul O'Callaghan"
+      ],
       "hosts": [
         "Fanni Melles"
       ]
@@ -93022,6 +93324,18 @@
         "Fanni Melles"
       ]
     },
+    "wtf4cities::7bd1d71d-d4de-420e-a28d-29657071fc1c": {
+      "id": "wtf4cities::7bd1d71d-d4de-420e-a28d-29657071fc1c",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "More human cities, not just smarter - Oscar Huerta Melchor (486)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/More-human-cities--not-just-smarter---Oscar-Huerta-Melchor-486-e3snl53",
+      "guid": "7bd1d71d-d4de-420e-a28d-29657071fc1c",
+      "guests": [],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
     "wtf4cities::7bf758f9-c875-43d8-b2bc-433a76c59825": {
       "id": "wtf4cities::7bf758f9-c875-43d8-b2bc-433a76c59825",
       "podcastId": "wtf4cities",
@@ -93225,6 +93539,18 @@
       "title": "210I_Trailer_Pearl Ng, the Head of Smart City, Innovation and Improvement at City of Casey",
       "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/210I_Trailer_Pearl-Ng--the-Head-of-Smart-City--Innovation-and-Improvement-at-City-of-Casey-e2c46a7",
       "guid": "8325f242-7ca9-45f9-92e4-eff16157a931",
+      "guests": [],
+      "hosts": [
+        "Fanni Melles"
+      ]
+    },
+    "wtf4cities::8342a42f-b832-4396-8ded-6443321b3387": {
+      "id": "wtf4cities::8342a42f-b832-4396-8ded-6443321b3387",
+      "podcastId": "wtf4cities",
+      "podcast": "WTF4Cities",
+      "title": "Augmentation or automation? AI in urban planning and governance (485)",
+      "url": "https://podcasters.spotify.com/pod/show/fanni-melles/episodes/Augmentation-or-automation--AI-in-urban-planning-and-governance-485-e3ss1bb",
+      "guid": "8342a42f-b832-4396-8ded-6443321b3387",
       "guests": [],
       "hosts": [
         "Fanni Melles"
